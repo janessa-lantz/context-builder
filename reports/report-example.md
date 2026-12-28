@@ -16,11 +16,11 @@
 
 ## Sales calls
 
-No new calls this week. (The Globex discovery call was parsed on 2026-11-12. See its [summary](../sales-calls/summaries/2026-11-12-globex.md).)
+No new calls this week. (The Globex discovery call was parsed on 2026-11-12. See its [summary](../sales-calls/summaries/summary-example.md).)
 
 ## Competitors
 
-- Ledgerly: Ledgerly is moving its headline from capture accuracy to close speed, which is the company's ground; expect it in competitive deals. ([page](../competitors/ledgerly.md))
+- Ledgerly: Ledgerly is moving its headline from capture accuracy to close speed, which is the company's ground; expect it in competitive deals. ([page](../competitors/competitor-example.md))
 - 0 quiet weeks.
 
 ## Content index

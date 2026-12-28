@@ -8,7 +8,7 @@ last_updated: 2026-11-23
 
 # Ledgerly
 
-> **Fictional example.** Ledgerly is a made-up competitor of Acme (the company), and every URL and event below is invented. This page shows three weeks of the weekly run in the format of [template.md](template.md): an active week, a week with a sales-call mention, and a quiet week. Delete this file and its [watchlist](watchlist.md) row when you set up your own copy.
+> **Fictional example.** Ledgerly is a made-up competitor of Acme (the company), and every URL and event below is invented. This page shows three weeks of the weekly run in the format of [competitor-template.md](competitor-template.md): an active week, a week with a sales-call mention, and a quiet week. It's reference only, and the jobs never read it as data.
 
 ## Profile
 
@@ -42,5 +42,5 @@ last_updated: 2026-11-23
 
 | Signal | What changed | Source |
 |--------|--------------|--------|
-| `buyer` | A prospect said they trialed Ledgerly last spring and dropped it because "it couldn't handle our three-way match on purchase orders." | [2026-11-12-globex.md](../sales-calls/summaries/2026-11-12-globex.md) |
+| `buyer` | A prospect said they trialed Ledgerly last spring and dropped it because "it couldn't handle our three-way match on purchase orders." | [summary-example.md](../sales-calls/summaries/summary-example.md) |
 | `pricing` | The free tier dropped from 250 to 100 invoices a month. | [pricing](https://ledgerly.example.com/pricing) |

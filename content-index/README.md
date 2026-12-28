@@ -1,10 +1,8 @@
 # Content index
 
-Five indexes that together record everything a company has published and what each piece says. Together they answer questions like "what's our pricing page saying right now?", "which customers can we point to?", and "do we have anything on this topic?" without anyone opening the website.
-
 ## Purpose
 
-The content index records what the company has already published, so your agents can spot the gaps. When a sales call raises a question, objection, or use case, or a competitor run turns up a new claim, the agent checks the index to see whether the company already has content that answers it. If nothing in the index covers it, that's a gap worth filling.
+The content index records what the company has already published, so your agents can spot the gaps. It answers questions like "what's our pricing page saying right now?", "which customers can we point to?", and "do we have anything on this topic?" without anyone opening the website. When a sales call raises a question, objection, or use case, or a competitor run turns up a new claim, the agent checks the index to see whether the company already has content that answers it. If nothing in the index covers it, that's a gap worth filling.
 
 ## What's in it
 
@@ -28,14 +26,11 @@ Each folder holds the same three things:
 
 Pages that are deliberately left out go in [skipped.md](skipped.md), so the next run doesn't parse them again.
 
-## See an example first
+The [build-content-index](../jobs/build-content-index.md) job builds it once, following "Building the first index" below. The [update-content-index](../jobs/update-content-index.md) job keeps it current every week, following "Keeping it current."
 
-Each folder's `-example.md` file shows that section filled in for Acme, the same fictional company as the example sales call and competitor page. Read an example next to its template to see exactly how a site gets structured. Keep the examples for reference, or delete them once your own indexes are built.
+## See the example
 
-## How to run it
-
-- **First build:** ask your agent to **"Build the content index for [domain]."**
-- **After that:** ask it to **"Update the content index"** each week. Once a month, the update also re-checks the key pages.
+Each folder's `-example.md` file shows that section filled in for Acme, the same fictional company as the example sales call and competitor page. Read an example next to its template to see exactly how a site gets structured.
 
 ## Building the first index
 

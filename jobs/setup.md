@@ -19,18 +19,16 @@
    5. "The weekly report is always saved as markdown in the repo. Do you also want it emailed, posted to Slack, both, or neither? If so, to which address or channel?"
 3. **Write [config.md](config.md)** with the answers, plus today's date and the platform you're on.
 4. **Check the connections.** For each thing the answers need (the transcript source, email, Slack, the web), check that you can use it. If you can't, tell the person what's missing and how to connect it, and record "Not connected" in config.
-5. **Fill the watchlist.** For each competitor, find its homepage, pricing page, and blog or changelog, and add a row to [competitors/watchlist.md](../competitors/watchlist.md). Remove the placeholder and fictional Ledgerly rows.
+5. **Fill the watchlist.** For each competitor, find its homepage, pricing page, and blog or changelog, and add a row to [competitors/watchlist.md](../competitors/watchlist.md).
 6. **Build the content index** with [build-content-index](build-content-index.md).
-7. **Remove the fictional data files:** `sales-calls/transcripts/2026-11-12-globex.md`, `sales-calls/summaries/2026-11-12-globex.md`, and `competitors/ledgerly.md`. Otherwise the jobs would count them as real calls and competitors. Keep every `-example.md` file. They're reference only, and the jobs never read them as data.
-8. **Install the jobs.** Create one skill per job file, and one schedule for [weekly-run](weekly-run.md) on the configured day and time. If the platform can't schedule a job that writes to the repo, explain the [fallback](README.md#installing-on-your-platform) and ask the person how they want to proceed.
-9. **Do a first run.** Run [weekly-run](weekly-run.md) once now, so the person sees a real report.
+7. **Install the jobs.** Create one skill per job file, and one schedule for [weekly-run](weekly-run.md) on the configured day and time. If the platform can't schedule a job that writes to the repo, explain the [fallback](README.md#installing-on-your-platform) and ask the person how they want to proceed.
+8. **Do a first run.** Run [weekly-run](weekly-run.md) once now, so the person sees a real report.
 
 ## Done when
 
 - [ ] config.md has no placeholders left, except settings the person turned down.
 - [ ] Every competitor has a watchlist row with at least a homepage.
 - [ ] All five content-index sections exist as `<section>.md` files.
-- [ ] The fictional data files are deleted.
 - [ ] Each job is installed as a skill, and weekly-run is scheduled, or the person has agreed to the fallback.
 - [ ] The first weekly report is in [reports/](../reports/).
 

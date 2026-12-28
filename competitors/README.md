@@ -1,22 +1,29 @@
 # Competitors
 
-One page per competitor, updated every week in the same format. The page holds a stable **Profile** (who they are right now) and a **Weekly log** (what changed, week by week).
+## Purpose
 
-## See an example first
+One page per competitor, updated every week in the same format, so anyone can see what a competitor is saying now and what changed. New competitor claims feed the [issues](../issues/) table.
 
-[ledgerly.md](ledgerly.md) is a fictional competitor page with three weeks of entries: an active week, a week with a sales-call mention, and a quiet week. Its `buyer` row comes from the example sales call in [../sales-calls/summaries/](../sales-calls/summaries/). Delete the page and its watchlist row when you set up your own copy.
+## What's in it
 
-## How to run it
+```
+watchlist.md                who to track, and where to look for each one
+competitor-template.md      the exact page format
+competitor-example.md       a fictional competitor, with three weeks of entries
+<competitor>.md             one page per competitor on the watchlist
+```
 
-1. List the competitors in [watchlist.md](watchlist.md), with the sources to check for each.
-2. Once a week, ask your agent: **"Run the weekly competitor update."**
-3. The agent adds a dated entry to every page on the watchlist, in the format of [template.md](template.md).
+Each page holds a stable **Profile** (who they are right now) and a **Weekly log** (what changed, week by week). The [competitor-update](../jobs/competitor-update.md) job follows the steps below once a week.
 
-## The weekly run
+## See the example
+
+[competitor-example.md](competitor-example.md) shows an active week, a week with a sales-call mention, and a quiet week. Its `buyer` row comes from the [example sales call](../sales-calls/summaries/summary-example.md).
+
+## The weekly update
 
 For each competitor on the watchlist:
 
-1. **Create the page** from [template.md](template.md) if it doesn't exist yet. Fill the Profile from their homepage and pricing page.
+1. **Create the page** from [competitor-template.md](competitor-template.md) if it doesn't exist yet. Fill the Profile from their homepage and pricing page.
 2. **Check their own surfaces:** homepage, pricing page, blog or changelog. Compare the homepage headline, pricing, and claimed differentiators against the Profile.
 3. **Check outside sources** for the past 7 days: news and press, funding announcements, partnerships, job postings, review sites.
 4. **Check this week's sales calls:** read the Competition section of every summary in [../sales-calls/summaries/](../sales-calls/summaries/) dated in the week, and log each mention as a `buyer` row.

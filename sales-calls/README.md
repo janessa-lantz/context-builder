@@ -1,35 +1,37 @@
 # Sales calls
 
-Every sales call becomes one summary in the same format, so a quarter of calls can be read side by side.
+## Purpose
 
-## See an example first
+Every sales call becomes one summary in the same format, so a quarter of calls can be read side by side. The summaries feed the competitor pages (every competitor a prospect names) and the [issues](../issues/) table (questions and objections the company's content doesn't answer yet).
 
-Each folder holds its template and one fictional example of the same call: the [raw transcript](transcripts/2026-11-12-globex.md) and the [summary](summaries/2026-11-12-globex.md) the agent writes from it. Read the two side by side to see exactly how a call gets structured. Delete both files when you set up your own copy.
+## What's in it
 
-## How to run it
+```
+transcripts/
+  transcript-template.md   the transcript format, with agent instructions
+  transcript-example.md    a fictional call
+  YYYY-MM-DD-account.md    one transcript per call
+summaries/
+  summary-template.md      the exact summary format
+  summary-example.md       the summary of the fictional call
+  YYYY-MM-DD-account.md    one summary per transcript, with the same filename
+```
 
-1. Save the transcript in [transcripts/](transcripts/) in the format of [the transcript template](transcripts/transcript-template.md), named `YYYY-MM-DD-account-name.md`. Any source works: a call recorder export, a meeting-notes tool, or pasted text. When an agent saves it, the template tells the agent to fill in the source details and remove small talk.
-2. Ask your agent: **"Parse the new sales calls."**
-3. The agent writes one summary per transcript to [summaries/](summaries/), using the same filename, in the exact format of [the summary template](summaries/summary-template.md).
+The [parse-sales-calls](../jobs/parse-sales-calls.md) job collects transcripts and writes the summaries. A transcript counts as new when there's no summary with the same filename. Template and example files are never treated as calls.
 
-A transcript counts as new when it has no summary with the same filename yet.
+## See the example
 
-## Rules for the summary
+Read the [example transcript](transcripts/transcript-example.md) next to its [summary](summaries/summary-example.md) to see exactly how a call gets structured.
+
+## Rules
 
 - **Follow the template exactly.** Keep every heading, in order, even when the section is empty. Don't add sections.
 - **Say when something wasn't covered.** Use "Not discussed." or "Not identified." rather than leaving a section blank or guessing, so a reader knows you looked.
 - **Quote verbatim.** Killer Quotes are the prospect's exact words, never a paraphrase. Fix only obvious transcription errors, and say so.
 - **The prospect's words beat the seller's.** When the seller describes the product, record it as the seller's claim, under Interesting Tidbits if it's unconfirmed. Seller framing is not approved messaging.
-- **Every competitor goes under Competition**, including an internal build or "do nothing." Note what the prospect said about each one. The weekly [competitor](../competitors/) run picks these up.
-- **One call per summary.** Never mention another call, customer, or prospect by name inside a summary, even when the link seems obvious. Patterns across calls are a separate review.
+- **Every competitor goes under Competition**, including an internal build or "do nothing." Note what the prospect said about each one.
+- **One call per summary.** Never mention another call, customer, or prospect by name inside a summary, even when the link seems obvious. Patterns across calls belong in [issues](../issues/).
 - **How they heard about the company means first touch:** how they originally found the company, not how they got to this meeting.
 - **No invention.** If a MEDDPICC element wasn't said, don't infer it from the account's size or industry.
-
-## Before you finish
-
-- The title line, metadata block, and every section heading match [the summary template](summaries/summary-template.md).
-- Every quote under Killer Quotes appears word for word in the transcript.
-- Every vendor or alternative named on the call is listed under Competition.
-- Follow-ups have an owner and a date, or say "No owner or date set."
-
-> **Private data.** Transcripts and summaries hold customer conversations. Keep them in a private copy of this repo, never in a public fork.
+- **Follow-ups need an owner and a date,** or say "No owner or date set."
+- **Private data.** Transcripts and summaries hold customer conversations. Keep them in a private copy of this repo, never in a public one.

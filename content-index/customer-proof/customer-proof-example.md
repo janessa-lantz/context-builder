@@ -1,6 +1,6 @@
 # Customer proof - Acme
 
-> **Fictional example.** Acme is a made-up company (the same one that appears in the example sales call and competitor page), and every URL, name, and number below is invented. This is the customer proof section of a finished content index, in the format of [customer-proof-template.md](customer-proof-template.md). Keep it for reference, or delete it once your own `customer-proof.md` is built.
+> **Fictional example.** Acme is a made-up company (the same one that appears in the example sales call and competitor page), and every URL, name, and number below is invented. This is the customer proof section of a finished content index, in the format of [customer-proof-template.md](customer-proof-template.md). It's reference only, and the jobs never read it as data.
 
 **Domain:** acme.example.com
 

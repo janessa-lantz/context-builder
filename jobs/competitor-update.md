@@ -4,7 +4,7 @@
 
 **Needs:** Read and write access to the repo, and the web.
 
-**Reads:** [competitors/README.md](../competitors/README.md), [watchlist.md](../competitors/watchlist.md), [template.md](../competitors/template.md), each competitor page, and this week's sales-call summaries.
+**Reads:** [competitors/README.md](../competitors/README.md), [watchlist.md](../competitors/watchlist.md), [competitor-template.md](../competitors/competitor-template.md), each competitor page, and this week's sales-call summaries.
 
 **Writes:** One new weekly entry on every competitor page, plus a new page for any competitor added to the watchlist.
 
