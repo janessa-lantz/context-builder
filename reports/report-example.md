@@ -1,0 +1,46 @@
+# Weekly report - Acme - 2026-11-23
+
+> **Fictional example.** This is the report the weekly run would write for Acme, a made-up company, from the other fictional examples in this repo. It's in the format of [report-template.md](report-template.md).
+
+## This week
+
+- Ledgerly changed its homepage headline to a close-speed claim, "Close the books faster," which is the ground Acme's homepage stands on.
+- Wayne Logistics proof is on the website, but the contract only allows it in sales materials. It needs to come down or be approved.
+- Acme cut Starter pricing from $1.50 to $1.25 an invoice.
+- The pricing page contradicts itself on who gets the SOC 2 report, and prospects need that report to start a security review.
+
+## Needs a human
+
+- **Customer proof on the website without permission:** the Wayne Logistics logo (homepage) and result (multi-entity solution page) are `sales-only` under the MSA. See [iss-004](../issues/issues-example.md).
+- **Customer proof with no approval on record:** the Wayne Logistics video. Confirm before using it anywhere new. See [customer proof](../content-index/customer-proof/customer-proof-example.md).
+
+## Sales calls
+
+No new calls this week. (The Globex discovery call was parsed on 2026-11-12. See its [summary](../sales-calls/summaries/2026-11-12-globex.md).)
+
+## Competitors
+
+- Ledgerly: Ledgerly is moving its headline from capture accuracy to close speed, which is the company's ground; expect it in competitive deals. ([page](../competitors/ledgerly.md))
+- 0 quiet weeks.
+
+## Content index
+
+- **New:** 0 key pages · 0 customer proof · 1 blog ("How to cut month-end close from 9 days to 5") · 0 product releases · 0 other
+- **Key-page changes:** Pricing: Starter "$1.50 per invoice" → "$1.25 per invoice, billed monthly."
+- **Customer proof waiting on authorization:** Wayne Logistics video (`unknown`).
+
+## Issues
+
+- **New:** iss-005 (misaligned, high): the pricing page puts SOC 2 documentation in the Enterprise tier, but its own FAQ says the report is available to anyone under NDA.
+- **New:** iss-006 (mismatched, low): Ledgerly's new homepage headline makes the same close-speed claim as the company's homepage.
+- **Confidence up:** iss-002, low → medium: Ledgerly now claims implementation speed, and prospects don't believe the company's own speed claim.
+- **Open:** 2 mismatched · 2 missing · 2 misaligned
+
+## Run log
+
+| Job | Status | Commit |
+|-----|--------|--------|
+| parse-sales-calls | done | `parse-sales-calls 2026-11-23: 0 new summaries` |
+| competitor-update | done | `competitor-update 2026-11-23: 1 competitors, 3 changes` |
+| update-content-index | done | `update-content-index 2026-11-23: 1 new, 1 changed` |
+| find-issues | done | `find-issues 2026-11-23: 2 new, 1 updated` |
