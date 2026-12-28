@@ -4,7 +4,7 @@ Three templates for the market intelligence a marketing team should collect and 
 
 1. **[Sales calls](sales-calls/)**: every call becomes one summary in the same structure: marketing intelligence, killer quotes, MEDDPICC, and the tidbits that don't fit anywhere else.
 2. **[Competitors](competitors/)**: one page per competitor, with a stable profile and a weekly log of what changed.
-3. **[Content index](content-index/)**: one file recording what the company has published: a detailed record of each key page (homepage, pricing, product pages), plus a row for every blog post and asset.
+3. **[Content index](content-index/)**: one file recording what the company has published, in five sections: key pages, customer proof, blog, product releases (including the changelog), and other content.
 
 The value is in the consistency. When every call, every week, and every page looks the same, a quarter's worth can be read side by side, by a person or by an AI.
 
@@ -41,7 +41,10 @@ competitors/
 content-index/
   README.md                how to build the first index and keep it current
   key-pages.md             what a key page is, and how to parse each one (pricing included)
-  blog.md                  how to parse the blog and other owned content
+  customer-proof.md        how to parse case studies, testimonials, logos, and results
+  blog.md                  how to parse the blog
+  product-releases.md      how to parse the changelog and launch announcements
+  other-content.md         how to parse guides, webinars, events, and everything else
   index-template.md        the exact index format
   content-index.md         the index itself (starts as a fictional example)
 ```
