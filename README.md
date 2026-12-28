@@ -2,9 +2,9 @@
 
 This is a lightweight collection of templates and skills to help marketing teams better manage their customer intelligence. Context builder uses sale call transcripts, regular competitive intel scans, and a context index to identify gaps and issues in your messaging and content. 
 
-1. **[Sales calls](sales-calls/)**: every call becomes one summary in the same structure: marketing intelligence, killer quotes, MEDDPICC, and the tidbits that don't fit anywhere else.
-2. **[Competitors](competitors/)**: one page per competitor, with a stable profile and a weekly log of what changed.
-3. **[Content index](content-index/)**: a record of what the company has published, in five sections: key pages, customer proof, blog, product releases (including the changelog), and other content.
+1. **[Sales calls](sales-calls/)**: Give context-builder your sales call transcripts (or connect a tool like Granola) and it will build clean, formatted summaries that pull information marketers care about
+2. **[Competitors](competitors/)**: Give context-builder your competitor list and it will track key changes on each one and alert you to the most important changes
+3. **[Content index](content-index/)**: a record of what the company has published and the key messages. This is what context-builder uses to find gaps (without burning through tons of tokens every time). One important index here is customer proof which provides a simple template to track what customer proof you are authorized to use in what contexts. 
 4. **[Issues](issues/)**: one table that scans across the other three and surfaces content and messaging that's mismatched, missing, or misaligned.
 
 
