@@ -1,10 +1,11 @@
 # context-builder
 
-Three templates for the market intelligence a marketing team should collect and keep current, in a format any AI agent can follow:
+Four templates for the market intelligence a marketing team should collect and keep current, in a format any AI agent can follow:
 
 1. **[Sales calls](sales-calls/)**: every call becomes one summary in the same structure: marketing intelligence, killer quotes, MEDDPICC, and the tidbits that don't fit anywhere else.
 2. **[Competitors](competitors/)**: one page per competitor, with a stable profile and a weekly log of what changed.
-3. **[Content index](content-index/)**: one file recording what the company has published, in five sections: key pages, customer proof, blog, product releases (including the changelog), and other content.
+3. **[Content index](content-index/)**: a record of what the company has published, in five sections: key pages, customer proof, blog, product releases (including the changelog), and other content.
+4. **[Issues](issues/)**: one table that scans across the other three and surfaces content and messaging that's mismatched, missing, or misaligned.
 
 The value is in the consistency. When every call, every week, and every page looks the same, a quarter's worth can be read side by side, by a person or by an AI.
 
@@ -20,6 +21,7 @@ This project is built and maintained by [Janessa Lantz](https://www.linkedin.com
    - **"Parse the new sales calls."** Drop transcripts in `sales-calls/transcripts/` first.
    - **"Run the weekly competitor update."** List your competitors in `competitors/watchlist.md` first.
    - **"Build the content index for [domain]."** Once, to start. Then **"Update the content index"** each week.
+   - **"Find issues."** Each week, after the sales calls, competitors, and content index are up to date.
 
 ## What's here
 
@@ -47,6 +49,10 @@ content-index/
   other/                   guides, webinars, events, and everything else
   skipped.md               pages deliberately left out
                            (each section folder: README.md guide, -template.md, -example.md)
+issues/
+  README.md                the three kinds of issue, the run, and the rules
+  issues-template.md       the exact table format
+  issues-example.md        a finished table for Acme (fictional)
 ```
 
 The earlier, larger version of this project (messaging canon, parser, analyzer, and design skills) is tagged [`v1`](https://github.com/janessa-lantz/context-builder/tree/v1).
