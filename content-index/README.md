@@ -2,6 +2,10 @@
 
 One file that records everything a company has published and what each piece says. It answers questions like "what's our pricing page saying right now?" and "do we have anything on this topic?" without anyone opening the website.
 
+## Purpose
+
+The content index records what the company has already published, so your agents can spot the gaps. When a sales call raises a question, objection, or use case, or a competitor run turns up a new claim, the agent checks the index to see whether the company already has content that answers it. If nothing in the index covers it, that's a gap worth filling.
+
 The index has two parts:
 
 - **Key pages:** a detailed record of the pages that carry the company's core message (homepage, pricing, product pages, and so on). See [key-pages.md](key-pages.md).
