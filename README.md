@@ -25,7 +25,9 @@ This project is built and maintained by [Janessa Lantz](https://www.linkedin.com
 AGENTS.md                  instructions for the agent
 sales-calls/
   README.md                how to run it, and the rules
-  transcripts/             drop transcripts here (includes one fictional example)
+  transcripts/
+    transcript-template.md the transcript format, with agent instructions
+    <call>.md              one transcript per call (includes one fictional example)
   summaries/
     summary-template.md    the exact summary format
     <call>.md              one summary per transcript (includes the example's summary)
