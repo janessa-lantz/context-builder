@@ -1,11 +1,12 @@
 # context-builder
 
-Two templates for the market intelligence a marketing team should collect every week, in a format any AI agent can follow:
+Three templates for the market intelligence a marketing team should collect and keep current, in a format any AI agent can follow:
 
 1. **[Sales calls](sales-calls/)**: every call becomes one summary in the same structure: marketing intelligence, killer quotes, MEDDPICC, and the tidbits that don't fit anywhere else.
 2. **[Competitors](competitors/)**: one page per competitor, with a stable profile and a weekly log of what changed.
+3. **[Content index](content-index/)**: one file recording what the company has published: a detailed record of each key page (homepage, pricing, product pages), plus a row for every blog post and asset.
 
-The value is in the consistency. When every call and every week looks the same, a quarter's worth can be read side by side, by a person or by an AI.
+The value is in the consistency. When every call, every week, and every page looks the same, a quarter's worth can be read side by side, by a person or by an AI.
 
 ## Why it exists
 
@@ -15,9 +16,10 @@ This project is built and maintained by [Janessa Lantz](https://www.linkedin.com
 
 1. Make a **private** copy of this repo. Sales calls contain customer conversations and don't belong in a public fork.
 2. Open it with an AI coding agent (Claude Code, Codex, Cursor, or similar). The agent reads [AGENTS.md](AGENTS.md) for its instructions.
-3. Ask for one of the two jobs:
+3. Ask for one of the jobs:
    - **"Parse the new sales calls."** Drop transcripts in `sales-calls/transcripts/` first.
    - **"Run the weekly competitor update."** List your competitors in `competitors/watchlist.md` first.
+   - **"Build the content index for [domain]."** Once, to start. Then **"Update the content index"** each week.
 
 ## What's here
 
@@ -36,6 +38,12 @@ competitors/
   README.md                the weekly run, signals, and rules
   watchlist.md             who to track and where to look
   <competitor>.md          one page per competitor (includes one fictional example)
+content-index/
+  README.md                how to build the first index and keep it current
+  key-pages.md             what a key page is, and how to parse each one (pricing included)
+  blog.md                  how to parse the blog and other owned content
+  index-template.md        the exact index format
+  content-index.md         the index itself (starts as a fictional example)
 ```
 
 The earlier, larger version of this project (messaging canon, parser, analyzer, and design skills) is tagged [`v1`](https://github.com/janessa-lantz/context-builder/tree/v1).
