@@ -1,18 +1,18 @@
 # Content index - [Company name]
 
-**Domain:** [company.com, plus any separate blog or docs domains]
+**Domain:** [company.com, plus any separate blog, docs, or changelog domains]
 
 **Last full build:** [YYYY-MM-DD]
 
 **Last updated:** [YYYY-MM-DD]
 
-**Counts:** [N] key pages, [N] content pieces, [N] skipped
+**Counts:** [N] key pages · [N] customer proof · [N] blog posts · [N] product releases · [N] other · [N] skipped
 
 ---
 
 ## Key pages
 
-Parsed per [key-pages.md](key-pages.md). Quote exactly. When something isn't on the page, write "None on the page."
+Homepage, product pages, solution pages, pricing, and demo request or sign-up only. Parsed per [key-pages.md](key-pages.md). Quote exactly. When something isn't on the page, write "None on the page."
 
 ### Homepage
 
@@ -25,8 +25,38 @@ Parsed per [key-pages.md](key-pages.md). Quote exactly. When something isn't on 
   1. "[Section heading]": [what it covers]
   2. "[Section heading]": [what it covers]
 - **Proof shown:** [Logos, metrics, awards, testimonials]
-- **Products in the nav:** [Product names as listed]
+- **Nav:** [Products and solutions as listed]
 - **Changes:** [YYYY-MM-DD: what changed, old and new wording, or "None since first build."]
+
+### Product: [Product name]
+
+**URL:** [URL] · **Checked:** [YYYY-MM-DD]
+
+- **Headline:** "[H1]" / "[Subhead]"
+- **What it does:** "[The page's own description]"
+- **Capabilities:** [Feature headings as listed]
+- **Integrations:** [Named integrations]
+- **Proof shown:** [Customers, quotes, metrics on this page]
+- **CTA:** "[Button text]"
+- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
+
+*(Repeat for each product page.)*
+
+### Solution: [Solution name]
+
+**URL:** [URL] · **Checked:** [YYYY-MM-DD]
+
+- **Solution type:** [audience, use-case, or industry]
+- **Audience:** "[Who it's for]"
+- **Headline:** "[H1]" / "[Subhead]"
+- **Pains named:** "[Verbatim]"
+- **Products featured:** [Products the page points to]
+- **How it differs from the homepage (summary):** [One line]
+- **Proof shown:** [Customers, quotes, metrics on this page]
+- **CTA:** "[Button text]"
+- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
+
+*(Repeat for each solution page.)*
 
 ### Pricing
 
@@ -44,67 +74,29 @@ Parsed per [key-pages.md](key-pages.md). Quote exactly. When something isn't on 
   - "[Question]": [One-line summary of the answer]
 - **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
 
-### Product: [Product name]
+### Demo request or sign-up
 
 **URL:** [URL] · **Checked:** [YYYY-MM-DD]
 
-- **Headline:** "[H1]" / "[Subhead]"
-- **What it does:** "[The page's own description]"
-- **Capabilities:** [Feature headings as listed]
-- **Integrations:** [Named integrations]
-- **Proof:** [Customers, quotes, metrics on this page]
-- **CTA:** "[Button text]"
-- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
-
-*(Repeat for each product page.)*
-
-### About
-
-**URL:** [URL] · **Checked:** [YYYY-MM-DD]
-
-- **Mission or belief:** "[Verbatim]"
-- **Origin story (summary):** [How and why the company started]
-- **Founders and leadership:** [Names and titles]
-- **Investors and funding:** [Named investors, round sizes]
-- **Company metrics:** [Numbers the page states]
-- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
-
-### Customers
-
-**URL:** [URL] · **Checked:** [YYYY-MM-DD]
-
-- **Named customers:** [Every customer named on the page]
-- **Case studies:**
-  - [Customer]: "[Headline outcome, with the number]" ([URL])
-- **Testimonials:**
-  - "[Quote]" - [Name, title, company]
-- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
-
-### Contact sales or sign-up
-
-**URL:** [URL] · **Checked:** [YYYY-MM-DD]
-
+- **Type:** [demo-request or sign-up]
 - **Headline and promise:** "[Verbatim]"
 - **Form fields:** [Fields, in order]
 - **What happens next:** [What the page says about the follow-up]
 - **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
 
-### [Segment, use-case, or comparison page]: [Page name]
+---
 
-**URL:** [URL] · **Checked:** [YYYY-MM-DD]
+## Customer proof
 
-- **Audience:** "[Who it's for]"
-- **Headline:** "[H1]" / "[Subhead]"
-- **Pains named:** "[Verbatim]"
-- **How it differs from the homepage (summary):** [One line]
-- **Competitor differences claimed:** [For comparison pages: each claimed difference, verbatim. Delete this line for other pages.]
-- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
+Parsed per [customer-proof.md](customer-proof.md). Grouped by customer, alphabetically.
 
-*(Repeat for each page, or delete the section if the site has none.)*
+| Customer | Type | Industry | Size | Products | Proof | Where it appears | Published | Last checked |
+|----------|------|----------|------|----------|-------|------------------|-----------|--------------|
+| [Customer] | [type] | [Industry] | [Size] | [Products] | "[Result, quote, or Logo only]" | [URLs] | [YYYY-MM-DD] | [YYYY-MM-DD] |
 
 ---
 
-## Content
+## Blog
 
 Parsed per [blog.md](blog.md). Newest first.
 
@@ -114,7 +106,29 @@ Parsed per [blog.md](blog.md). Newest first.
 
 ---
 
+## Product releases
+
+Parsed per [product-releases.md](product-releases.md). Newest first.
+
+| Release | Date | Type | Product | What it does | Availability | Changelog | Announcement |
+|---------|------|------|---------|--------------|--------------|-----------|--------------|
+| [Release name] | [YYYY-MM-DD] | [type] | [Product] | "[Description]" | [Tiers, beta or GA] | [URL or None] | [URL or None] |
+
+---
+
+## Other
+
+Parsed per [other-content.md](other-content.md). Newest first.
+
+| Title | URL | Type | Date | Topics | Audience | Main point | CTA | Last checked |
+|-------|-----|------|------|--------|----------|------------|-----|--------------|
+| [Title] | [URL] | [type] | [YYYY-MM-DD] | [topic, topic] | [Audience] | [One sentence] | "[CTA]" | [YYYY-MM-DD] |
+
+---
+
 ## Topics
+
+Shared by Blog and Other.
 
 | Topic | Pieces |
 |-------|--------|
