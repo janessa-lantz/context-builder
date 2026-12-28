@@ -13,7 +13,7 @@ The content index has five sections, one folder each. Every piece of published c
 | Section | What goes in it | Folder |
 |---------|-----------------|--------|
 | **Key pages** | The homepage, product pages, solution pages, the pricing page, and the demo-request or sign-up page. Nothing else. | [key-pages/](key-pages/) |
-| **Customer proof** | Case studies, testimonials, customer logos, customer videos, and customer-specific results, wherever they appear on the site. | [customer-proof/](customer-proof/) |
+| **Customer proof** | Customer names, logos, testimonials, results, case studies, videos, and references, on the website or approved for sales materials only. Every row says exactly how it can be used. | [customer-proof/](customer-proof/) |
 | **Blog** | Blog posts, except customer stories (customer proof) and release announcements (product releases). | [blog/](blog/) |
 | **Product releases** | The changelog, release notes, and announcements of new products, features, and integrations. | [product-releases/](product-releases/) |
 | **Other** | Everything else the company owns: guides, ebooks, reports, webinars, events, podcasts, the about page, comparison pages, docs landing pages, and newsroom posts. | [other/](other/) |
