@@ -2,6 +2,10 @@
 
 One page per competitor, updated every week in the same format. The page holds a stable **Profile** (who they are right now) and a **Weekly log** (what changed, week by week).
 
+## See an example first
+
+[ledgerly.md](ledgerly.md) is a fictional competitor page with three weeks of entries: an active week, a week with a sales-call mention, and a quiet week. Its `buyer` row comes from the example sales call in [../sales-calls/summaries/](../sales-calls/summaries/). Delete the page and its watchlist row when you set up your own copy.
+
 ## How to run it
 
 1. List the competitors in [watchlist.md](watchlist.md), with the sources to check for each.

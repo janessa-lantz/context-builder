@@ -35,7 +35,7 @@ competitors/
   template.md              the exact competitor page format
   README.md                the weekly run, signals, and rules
   watchlist.md             who to track and where to look
-  <competitor>.md          one page per competitor
+  <competitor>.md          one page per competitor (includes one fictional example)
 ```
 
 The earlier, larger version of this project (messaging canon, parser, analyzer, and design skills) is tagged [`v1`](https://github.com/janessa-lantz/context-builder/tree/v1).
