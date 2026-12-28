@@ -24,16 +24,18 @@ This project is built and maintained by [Janessa Lantz](https://www.linkedin.com
 ```
 AGENTS.md                  instructions for the agent
 sales-calls/
-  template.md              the exact summary format
   README.md                how to run it, and the rules
-  transcripts/             drop transcripts here
-  summaries/               one summary per transcript
-  example/                 a fictional call, transcript and summary side by side
+  transcripts/
+    transcript-template.md the transcript format, with agent instructions
+    <call>.md              one transcript per call (includes one fictional example)
+  summaries/
+    summary-template.md    the exact summary format
+    <call>.md              one summary per transcript (includes the example's summary)
 competitors/
   template.md              the exact competitor page format
   README.md                the weekly run, signals, and rules
   watchlist.md             who to track and where to look
-  <competitor>.md          one page per competitor
+  <competitor>.md          one page per competitor (includes one fictional example)
 ```
 
 The earlier, larger version of this project (messaging canon, parser, analyzer, and design skills) is tagged [`v1`](https://github.com/janessa-lantz/context-builder/tree/v1).

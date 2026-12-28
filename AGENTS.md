@@ -4,7 +4,7 @@ You are an AI agent operating this repo. It does two jobs, and each one has a fi
 
 ## What to do when the user asks
 
-- **"Parse the new sales calls"** (or "summarize this call"): for every transcript in [sales-calls/transcripts/](sales-calls/transcripts/) without a matching file in [sales-calls/summaries/](sales-calls/summaries/), write a summary in the format of [sales-calls/template.md](sales-calls/template.md). The rules are in [sales-calls/README.md](sales-calls/README.md). If the user pastes a transcript instead, save it to `transcripts/` first.
+- **"Parse the new sales calls"** (or "summarize this call"): for every transcript in [sales-calls/transcripts/](sales-calls/transcripts/) without a matching summary (same filename) in [sales-calls/summaries/](sales-calls/summaries/), write a summary in the format of [sales-calls/summaries/summary-template.md](sales-calls/summaries/summary-template.md). The rules are in [sales-calls/README.md](sales-calls/README.md). If the user pastes a transcript instead, first save it to `transcripts/` in the format of [sales-calls/transcripts/transcript-template.md](sales-calls/transcripts/transcript-template.md), following that template's agent instructions. Skip both template files when looking for new transcripts.
 - **"Run the weekly competitor update"**: for every competitor in [competitors/watchlist.md](competitors/watchlist.md), add this week's entry to its page in the format of [competitors/template.md](competitors/template.md). The steps and rules are in [competitors/README.md](competitors/README.md).
 
 ## Rules for both jobs

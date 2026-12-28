@@ -4,13 +4,13 @@ Every sales call becomes one summary in the same format, so a quarter of calls c
 
 ## See an example first
 
-[example/](example/) has a fictional call: the [raw transcript](example/2026-11-12-globex-transcript.md) and the [summary](example/2026-11-12-globex-summary.md) the agent writes from it. Read the two side by side to see exactly how a call gets structured. Delete the folder when you set up your own copy.
+Each folder holds its template and one fictional example of the same call: the [raw transcript](transcripts/2026-11-12-globex.md) and the [summary](summaries/2026-11-12-globex.md) the agent writes from it. Read the two side by side to see exactly how a call gets structured. Delete both files when you set up your own copy.
 
 ## How to run it
 
-1. Drop the transcript into [transcripts/](transcripts/), named `YYYY-MM-DD-account-name.md` (any source works: a call recorder export, a meeting-notes tool, or pasted text).
+1. Save the transcript in [transcripts/](transcripts/) in the format of [the transcript template](transcripts/transcript-template.md), named `YYYY-MM-DD-account-name.md`. Any source works: a call recorder export, a meeting-notes tool, or pasted text. When an agent saves it, the template tells the agent to fill in the source details and remove small talk.
 2. Ask your agent: **"Parse the new sales calls."**
-3. The agent writes one summary per transcript to [summaries/](summaries/), using the same filename, in the exact format of [template.md](template.md).
+3. The agent writes one summary per transcript to [summaries/](summaries/), using the same filename, in the exact format of [the summary template](summaries/summary-template.md).
 
 A transcript counts as new when it has no summary with the same filename yet.
 
@@ -27,7 +27,7 @@ A transcript counts as new when it has no summary with the same filename yet.
 
 ## Before you finish
 
-- The title line, metadata block, and every section heading match [template.md](template.md).
+- The title line, metadata block, and every section heading match [the summary template](summaries/summary-template.md).
 - Every quote under Killer Quotes appears word for word in the transcript.
 - Every vendor or alternative named on the call is listed under Competition.
 - Follow-ups have an owner and a date, or say "No owner or date set."
