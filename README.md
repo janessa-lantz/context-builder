@@ -1,6 +1,6 @@
 # context-builder
 
-This is a lightweight collection of templates and skills to help marketing teams better manage their customer intelligence. Context builder uses sale call transcripts, regular competitive intel scans, and a context index to identify gaps and issues in your messaging and content. 
+This is a lightweight collection of templates and skills to help marketing teams better manage their customer intelligence. Context builder uses sales call transcripts, regular competitive intel scans, and a content index to identify gaps and issues in your messaging and content. 
 
 1. **[Sales calls](sales-calls/)**: Give context-builder your sales call transcripts (or connect a tool like Granola) and it will build clean, formatted summaries that pull information marketers care about
 2. **[Competitors](competitors/)**: Give context-builder your competitor list and it will track key changes on each one and alert you to the most important changes
@@ -12,9 +12,32 @@ This is a lightweight collection of templates and skills to help marketing teams
 
 This project is built and maintained by [Janessa Lantz](https://www.linkedin.com/in/janessalantz/) (that's me!). I built a communications team at HubSpot (post-IPO), built the dbt Labs marketing team from <$1M to close to $100M in revenue, and now work with earlier-stage companies as a fractional marketing leader and consultant. I use these templates in every client engagement. If anything here is useful for your own work, take it!
 
+## How it fits together
+
+```mermaid
+flowchart LR
+    calls["Sales calls<br/>one summary per call"] --> issues
+    calls --> competitors["Competitors<br/>a weekly log per competitor"]
+    competitors --> issues
+    index["Content index<br/>what's already published"] --> issues["Issues<br/>mismatched, missing, misaligned"]
+    issues --> report["Weekly report"]
+```
+
+Sales calls and competitor scans show what the market is saying. The content index shows what the company has already published. The issues table compares the two and finds the gaps. A [weekly job](jobs/weekly-run.md) runs all of it in order and writes a [report](reports/report-example.md).
+
+## Meet the examples
+
+Every folder has a template and a filled-in example, and the examples share one fictional cast, so they link to each other:
+
+- **Acme** is the company. It sells accounts-payable automation. The [content index examples](content-index/) describe its website.
+- **Globex** is a prospect. Its discovery call is the [sales-call example](sales-calls/summaries/summary-example.md).
+- **Ledgerly** is Acme's competitor. Globex mentions it on the call, and it has its own [competitor page](competitors/competitor-example.md).
+
+The [issues example](issues/issues-example.md) and the [report example](reports/report-example.md) are built entirely from the three. Start with the report to see what context-builder produces.
+
 ## How to use it
 
-1. Make a **private** copy of this repo. Sales calls contain customer conversations and don't belong in a public fork.
+1. Click **Use this template** at the top of the GitHub page and create a **private** repo. Sales calls and customer proof don't belong in public.
 2. Point an AI agent at it (Claude, ChatGPT, Grok, or another that can read and write a repo). The agent reads [AGENTS.md](AGENTS.md) for its instructions.
 3. Say **"Set up context-builder."** The agent asks five questions, builds your first content index, installs each job as a skill, and schedules a weekly run that commits the updates and writes a [report](reports/). See [jobs/](jobs/) for what runs and when.
 
@@ -25,18 +48,15 @@ You can also run any job by hand: "Parse the new sales calls," "Run the weekly c
 ```
 AGENTS.md                  instructions for the agent
 sales-calls/
-  README.md                how to run it, and the rules
-  transcripts/
-    transcript-template.md the transcript format, with agent instructions
-    <call>.md              one transcript per call (includes one fictional example)
-  summaries/
-    summary-template.md    the exact summary format
-    <call>.md              one summary per transcript (includes the example's summary)
+  README.md                purpose, what's in it, and the rules
+  transcripts/             transcript-template.md, transcript-example.md, one file per call
+  summaries/               summary-template.md, summary-example.md, one summary per call
 competitors/
-  template.md              the exact competitor page format
-  README.md                the weekly run, signals, and rules
+  README.md                the weekly update, signals, and rules
   watchlist.md             who to track and where to look
-  <competitor>.md          one page per competitor (includes one fictional example)
+  competitor-template.md   the exact page format
+  competitor-example.md    a fictional competitor
+  <competitor>.md          one page per competitor
 content-index/
   README.md                purpose, how to build the first index, and how to keep it current
   key-pages/               homepage, product, solution, pricing, and demo or sign-up pages
@@ -66,5 +86,17 @@ reports/
   report-example.md        a finished report for Acme (fictional)
   YYYY-MM-DD.md            one report per weekly run
 ```
+
+Every folder works the same way: a `README.md` that explains it, a `-template.md` with the exact format, and an `-example.md` filled in for Acme. Agents never write into templates or examples.
+
+## Glossary
+
+- **Job:** a piece of recurring work, such as parsing sales calls. Each job is a file in [jobs/](jobs/) that an agent installs as a skill. One scheduled job, the weekly run, runs the rest in order.
+- **Key page:** one of the five page types that carry a company's core message: the homepage, product pages, solution pages, pricing, and the demo-request or sign-up page.
+- **Customer proof:** anything a customer has let the company say about them: a name, a logo, a quote, a result, a case study, a video, or a reference call.
+- **Authorization:** exactly how a piece of customer proof may be used: `public` (anywhere), `sales-only` (sales materials, never the website), `internal-only`, or `unknown`.
+- **Mismatched:** how the market talks about something doesn't match how the company talks about it.
+- **Missing:** the market asks for something the company hasn't published.
+- **Misaligned:** the company's own content disagrees with itself.
 
 The earlier, larger version of this project (messaging canon, parser, analyzer, and design skills) is tagged [`v1`](https://github.com/janessa-lantz/context-builder/tree/v1).

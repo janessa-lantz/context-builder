@@ -14,16 +14,17 @@
    - If config's transcript source is a connected tool, pull every call since the last run that matches "Which calls count." Save each one to `sales-calls/transcripts/YYYY-MM-DD-account-name.md`, following the agent instructions in [transcript-template.md](../sales-calls/transcripts/transcript-template.md).
    - If someone pasted a transcript, save it the same way.
    - If the source is `folder`, use what's already there.
-2. **Find the transcripts that need a summary:** every file in `sales-calls/transcripts/` with no summary of the same name in `sales-calls/summaries/`. Skip the template.
+2. **Find the transcripts that need a summary:** every file in `sales-calls/transcripts/` with no summary of the same name in `sales-calls/summaries/`. Skip the template and example files.
 3. **Write one summary per transcript,** in the exact format of [summary-template.md](../sales-calls/summaries/summary-template.md), following the rules in [sales-calls/README.md](../sales-calls/README.md).
-4. **Run the "Before you finish" checks** in [sales-calls/README.md](../sales-calls/README.md) on each summary.
-5. **Commit and push:** `parse-sales-calls <YYYY-MM-DD>: <N> new summaries`.
+4. **Commit and push:** `parse-sales-calls <YYYY-MM-DD>: <N> new summaries`.
 
 ## Done when
 
 - [ ] Every transcript has a summary with the same filename.
 - [ ] Every Killer Quote appears word for word in its transcript.
 - [ ] Every competitor named on a call is listed under Competition.
+- [ ] Every heading matches [summary-template.md](../sales-calls/summaries/summary-template.md), in order.
+- [ ] Every follow-up has an owner and a date, or says "No owner or date set."
 
 ## Report
 

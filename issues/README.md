@@ -1,8 +1,22 @@
 # Issues
 
+## Purpose
+
 One table of the places where the company's content and messaging need attention. The agent builds it by scanning across the three other folders: [sales calls](../sales-calls/), [competitors](../competitors/), and the [content index](../content-index/). It surfaces what's **mismatched**, **missing**, or **misaligned** so a human can decide what to fix.
 
-The issues table is `issues.md`, built from [issues-template.md](issues-template.md). See [issues-example.md](issues-example.md) for a finished one.
+## What's in it
+
+```
+issues-template.md      the exact table format
+issues-example.md       a finished table for Acme (fictional)
+issues.md               the live table, created on the first run
+```
+
+The [find-issues](../jobs/find-issues.md) job follows "The run" below once a week, after the other jobs.
+
+## See the example
+
+[issues-example.md](issues-example.md) has seven issues built entirely from the other fictional examples, covering all three kinds, every confidence level, and one closed issue.
 
 ## The three kinds of issue
 
@@ -13,10 +27,6 @@ The issues table is `issues.md`, built from [issues-template.md](issues-template
 | **misaligned** | The company's own content disagrees with itself. | Any part of the content index against the key pages, or two key pages against each other. Also customer proof used somewhere its authorization doesn't allow. | The pricing page lists a feature as Enterprise-only, but a blog post says every plan has it. |
 
 Each issue has exactly one kind. If a finding seems to fit two, pick the one that names the fix: missing means "publish something," misaligned means "make our content agree," and mismatched means "change how we say it."
-
-## How to run it
-
-Ask your agent to **"Find issues."** Run it after each weekly batch: once the new sales calls are parsed and the weekly competitor update is done.
 
 ## The run
 

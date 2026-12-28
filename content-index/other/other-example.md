@@ -1,6 +1,6 @@
 # Other content - Acme
 
-> **Fictional example.** Acme is a made-up company (the same one that appears in the example sales call and competitor page), and every URL, name, and number below is invented. This is the other content section of a finished content index, in the format of [other-template.md](other-template.md). Keep it for reference, or delete it once your own `other.md` is built.
+> **Fictional example.** Acme is a made-up company (the same one that appears in the example sales call and competitor page), and every URL, name, and number below is invented. This is the other content section of a finished content index, in the format of [other-template.md](other-template.md). It's reference only, and the jobs never read it as data.
 
 **Domain:** acme.example.com
 

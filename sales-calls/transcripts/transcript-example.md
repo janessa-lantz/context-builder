@@ -1,6 +1,6 @@
 # Transcript - Globex - 2026-11-12 - Discovery
 
-> **Fictional example.** Acme (the company) and Globex (the prospect) are made-up companies, and the people are invented. This is what a transcript in this folder might look like, in the format of [the transcript template](transcript-template.md), with the small talk already removed. See [the matching summary](../summaries/2026-11-12-globex.md) for how it gets structured. Delete this file when you set up your own copy.
+> **Fictional example.** Acme (the company) and Globex (the prospect) are made-up companies, and the people are invented. This is what a transcript in this folder might look like, in the format of [the transcript template](transcript-template.md), with the small talk already removed. See [the matching summary](../summaries/summary-example.md) for how it gets structured. It's reference only, and the jobs never read it as data.
 
 **Account name:** Globex
 

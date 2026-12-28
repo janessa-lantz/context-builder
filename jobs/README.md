@@ -50,6 +50,6 @@ Platforms change quickly, so check what yours supports today:
 
 - **Commit directly to the main branch,** one commit per job, with a message in the form `<job> <YYYY-MM-DD>: <what changed>` (for example, `parse-sales-calls 2026-11-23: 2 new summaries`).
 - **Pull before you start, and push when you finish.** If the push is rejected because someone else pushed first, pull, re-apply your changes, and push once more. If it fails again, stop and say so in the report.
-- **Never write into a template or an `-example` file.**
+- **Never write into a template or an `-example` file, and never read an example as data.** Examples are reference only.
 - **A failed step doesn't stop the run.** Record the failure in the report and go on to the next job. The one exception: if the repo can't be read or written, stop.
 - **Ask, don't guess, during setup.** During scheduled runs nobody is there to ask, so never guess. Record anything that needs a person under "Needs a human" in the report.
