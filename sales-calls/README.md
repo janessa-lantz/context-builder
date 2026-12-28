@@ -4,7 +4,7 @@ Every sales call becomes one summary in the same format, so a quarter of calls c
 
 ## See an example first
 
-[example/](example/) has a fictional call: the [raw transcript](example/2026-11-12-globex-transcript.md) and the [summary](example/2026-11-12-globex-summary.md) the agent writes from it. Read the two side by side to see exactly how a call gets structured. Delete the folder when you set up your own copy.
+Each folder holds one fictional example of the same call: the [raw transcript](transcripts/2026-11-12-globex.md) and the [summary](summaries/2026-11-12-globex.md) the agent writes from it. Read the two side by side to see exactly how a call gets structured. Delete both files when you set up your own copy.
 
 ## How to run it
 

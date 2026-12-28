@@ -26,9 +26,8 @@ AGENTS.md                  instructions for the agent
 sales-calls/
   template.md              the exact summary format
   README.md                how to run it, and the rules
-  transcripts/             drop transcripts here
-  summaries/               one summary per transcript
-  example/                 a fictional call, transcript and summary side by side
+  transcripts/             drop transcripts here (includes one fictional example)
+  summaries/               one summary per transcript (includes the example's summary)
 competitors/
   template.md              the exact competitor page format
   README.md                the weekly run, signals, and rules
