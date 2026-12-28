@@ -1,13 +1,12 @@
 # context-builder
 
-Four templates for the market intelligence a marketing team should collect and keep current, in a format any AI agent can follow:
+This is a lightweight collection of templates and skills to help marketing teams better manage their customer intelligence. Context builder uses sale call transcripts, regular competitive intel scans, and a context index to identify gaps and issues in your messaging and content. 
 
 1. **[Sales calls](sales-calls/)**: every call becomes one summary in the same structure: marketing intelligence, killer quotes, MEDDPICC, and the tidbits that don't fit anywhere else.
 2. **[Competitors](competitors/)**: one page per competitor, with a stable profile and a weekly log of what changed.
 3. **[Content index](content-index/)**: a record of what the company has published, in five sections: key pages, customer proof, blog, product releases (including the changelog), and other content.
 4. **[Issues](issues/)**: one table that scans across the other three and surfaces content and messaging that's mismatched, missing, or misaligned.
 
-The value is in the consistency. When every call, every week, and every page looks the same, a quarter's worth can be read side by side, by a person or by an AI.
 
 ## Why it exists
 
