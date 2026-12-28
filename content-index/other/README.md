@@ -1,5 +1,7 @@
 # Other content
 
+The other content index is `other.md`, built from [other-template.md](other-template.md). See [other-example.md](other-example.md) for a finished one.
+
 Everything the company owns that isn't a key page, customer proof, a blog post, or a product release goes here, one row per piece.
 
 ## What goes here
@@ -29,7 +31,7 @@ The "Resources," "Library," "Learn," "Events," and "Company" menus in the nav an
 | **URL** | The landing page URL. Add "(gated)" when there's a form in front of it. |
 | **Type** | One of the types above. |
 | **Date** | The publish date, or the event or webinar date, `YYYY-MM-DD`. Otherwise "Not dated." |
-| **Topics** | One to three topics from the index's topic list (shared with the Blog section). |
+| **Topics** | One to three topics, using the same names as the Blog index (see [how topics work](../blog/README.md#topics)). |
 | **Audience** | Who it's for, when the page makes that clear. Otherwise "General." |
 | **Main point** | One sentence giving its argument, takeaway, or purpose, in its own words where possible. |
 | **CTA** | The main button or call to action, verbatim. |
