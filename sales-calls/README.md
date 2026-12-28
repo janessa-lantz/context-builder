@@ -10,7 +10,7 @@ Each folder holds one fictional example of the same call: the [raw transcript](t
 
 1. Drop the transcript into [transcripts/](transcripts/), named `YYYY-MM-DD-account-name.md` (any source works: a call recorder export, a meeting-notes tool, or pasted text).
 2. Ask your agent: **"Parse the new sales calls."**
-3. The agent writes one summary per transcript to [summaries/](summaries/), using the same filename, in the exact format of [template.md](template.md).
+3. The agent writes one summary per transcript to [summaries/](summaries/), using the same filename, in the exact format of [the summary template](summaries/summary-template.md).
 
 A transcript counts as new when it has no summary with the same filename yet.
 
@@ -27,7 +27,7 @@ A transcript counts as new when it has no summary with the same filename yet.
 
 ## Before you finish
 
-- The title line, metadata block, and every section heading match [template.md](template.md).
+- The title line, metadata block, and every section heading match [the summary template](summaries/summary-template.md).
 - Every quote under Killer Quotes appears word for word in the transcript.
 - Every vendor or alternative named on the call is listed under Competition.
 - Follow-ups have an owner and a date, or say "No owner or date set."
