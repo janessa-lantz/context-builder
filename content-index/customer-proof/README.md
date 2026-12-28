@@ -1,5 +1,7 @@
 # Customer proof
 
+The customer proof index is `customer-proof.md`, built from [customer-proof-template.md](customer-proof-template.md). See [customer-proof-example.md](customer-proof-example.md) for a finished one.
+
 The customer proof index lists every customer the company names publicly and every result it attributes to one. It's the section agents check first when a sales call asks "who else like us uses this?"
 
 ## What counts

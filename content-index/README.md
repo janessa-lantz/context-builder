@@ -1,6 +1,6 @@
 # Content index
 
-One file that records everything a company has published and what each piece says. It answers questions like "what's our pricing page saying right now?", "which customers can we point to?", and "do we have anything on this topic?" without anyone opening the website.
+Five indexes that together record everything a company has published and what each piece says. Together they answer questions like "what's our pricing page saying right now?", "which customers can we point to?", and "do we have anything on this topic?" without anyone opening the website.
 
 ## Purpose
 
@@ -8,21 +8,29 @@ The content index records what the company has already published, so your agents
 
 ## What's in it
 
-The index has five sections. Every piece of published content belongs in exactly one of them:
+The content index has five sections, one folder each. Every piece of published content belongs in exactly one of them:
 
-| Section | What goes in it | How to parse it |
-|---------|-----------------|-----------------|
-| **Key pages** | The homepage, product pages, solution pages, the pricing page, and the demo-request or sign-up page. Nothing else. | [key-pages.md](key-pages.md) |
-| **Customer proof** | Case studies, testimonials, customer logos, customer videos, and customer-specific results, wherever they appear on the site. | [customer-proof.md](customer-proof.md) |
-| **Blog** | Blog posts, except customer stories (customer proof) and release announcements (product releases). | [blog.md](blog.md) |
-| **Product releases** | The changelog, release notes, and announcements of new products, features, and integrations. | [product-releases.md](product-releases.md) |
-| **Other** | Everything else the company owns: guides, ebooks, reports, webinars, events, podcasts, the about page, comparison pages, docs landing pages, and newsroom posts. | [other-content.md](other-content.md) |
+| Section | What goes in it | Folder |
+|---------|-----------------|--------|
+| **Key pages** | The homepage, product pages, solution pages, the pricing page, and the demo-request or sign-up page. Nothing else. | [key-pages/](key-pages/) |
+| **Customer proof** | Case studies, testimonials, customer logos, customer videos, and customer-specific results, wherever they appear on the site. | [customer-proof/](customer-proof/) |
+| **Blog** | Blog posts, except customer stories (customer proof) and release announcements (product releases). | [blog/](blog/) |
+| **Product releases** | The changelog, release notes, and announcements of new products, features, and integrations. | [product-releases/](product-releases/) |
+| **Other** | Everything else the company owns: guides, ebooks, reports, webinars, events, podcasts, the about page, comparison pages, docs landing pages, and newsroom posts. | [other/](other/) |
 
 When a piece could fit two sections, use the most specific one. A blog post that's a customer story goes in customer proof, and a blog post announcing a feature goes in product releases.
 
+Each folder holds the same three things:
+
+- **`README.md`:** how to find and parse that kind of content.
+- **`<section>-template.md`:** the exact format. The agent copies it to `<section>.md` (for example, `key-pages/key-pages.md`) and fills it in.
+- **`<section>-example.md`:** a finished example for Acme, a fictional company.
+
+Pages that are deliberately left out go in [skipped.md](skipped.md), so the next run doesn't parse them again.
+
 ## See an example first
 
-[content-index.md](content-index.md) is a filled-in index for Acme, a fictional company, with all five sections, the topic list, and a skipped list. Compare it with [index-template.md](index-template.md) to see how a site gets structured. Replace it with your own index when you set up your copy.
+Each folder's `-example.md` file shows that section filled in for Acme, the same fictional company as the example sales call and competitor page. Read an example next to its template to see exactly how a site gets structured. Keep the examples for reference, or delete them once your own indexes are built.
 
 ## How to run it
 
@@ -31,20 +39,20 @@ When a piece could fit two sections, use the most specific one. A blog post that
 
 ## Building the first index
 
-1. **Start from the template.** Copy [index-template.md](index-template.md) to `content-index.md` and fill in the header: company, domain, and today's date.
+1. **Start from the templates.** In each section folder, copy `<section>-template.md` to `<section>.md` and fill in the header: company, domain, and today's date.
 2. **Find every page.** Pull the sitemap (try `/sitemap.xml`, and follow it into its sub-sitemaps). If there's no sitemap, crawl the links in the homepage's top nav and footer. List every domain the company publishes on, including a separate blog, docs, or changelog domain.
 3. **Sort the pages.** Assign each URL to one of the five sections, using the table above, or mark it as skipped. Skip legal and policy pages, careers pages, category and tag archives, pagination, and versioned or duplicate copies.
-4. **Parse the key pages first,** following [key-pages.md](key-pages.md). The homepage and pricing page always come first.
-5. **Parse customer proof,** following [customer-proof.md](customer-proof.md). Include the logos and testimonials you found on the key pages.
-6. **Parse the blog, product releases, and other content,** following their guides. Build the topic list as you go.
-7. **Record the skips.** Add every skipped URL to the Skipped list with a one-line reason, so the next run doesn't parse it again.
-8. **Finish the header.** Set `Last full build` and `Last updated`, and fill in the counts for each section.
+4. **Parse the key pages first,** following [key-pages/README.md](key-pages/README.md). The homepage and pricing page always come first.
+5. **Parse customer proof,** following [customer-proof/README.md](customer-proof/README.md). Include the logos and testimonials you found on the key pages.
+6. **Parse the blog, product releases, and other content,** following each folder's README. Build the topic list as you go, and use the same topic names in Blog and Other.
+7. **Record the skips.** Add every skipped URL to [skipped.md](skipped.md) with a one-line reason.
+8. **Finish the headers.** Set `Last updated` and the count at the top of each `<section>.md`.
 
 A large site can have hundreds of pages. Parse the key pages, all the customer proof, the last 12 months of releases, and the 50 most recent blog posts first, then work back through the archive.
 
 ## Keeping it current
 
-- **Weekly:** check the sitemap, the blog's RSS feed, and the changelog for anything published since `Last updated`, and add each new piece to its section.
+- **Weekly:** check the sitemap, the blog's RSS feed, and the changelog for anything published since each index's `Last updated` date, and add each new piece to its section.
 - **Monthly:** re-check every key page. When a headline, price, or tier has changed, update the entry and record the change on its "Changes" line with the date, quoting the old and new wording. Re-check the customers page for new logos and case studies.
 - **When you see a change:** if a competitor run, a sales call, or a teammate flags that a key page changed, re-check it right away.
 

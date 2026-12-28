@@ -1,6 +1,6 @@
 # Blog
 
-The blog index has one row per blog post. Customer stories go under [Customer proof](customer-proof.md), and posts announcing a release go under [Product releases](product-releases.md). Every other post goes here.
+The blog index (`blog.md`, built from [blog-template.md](blog-template.md)) has one row per blog post. See [blog-example.md](blog-example.md) for a finished one. Customer stories go under [Customer proof](../customer-proof/), and posts announcing a release go under [Product releases](../product-releases/). Every other post goes here.
 
 ## Finding the posts
 
@@ -20,7 +20,7 @@ Don't index category pages, tag pages, author pages, or blog index pages. They l
 | **Type** | One of: `thought-leadership`, `how-to`, `company-news`, `comparison`, `glossary-seo`, `engineering`. |
 | **Published** | The publish date, `YYYY-MM-DD`. If there's only an "updated" date, use it and add "(updated)". |
 | **Author** | The byline, as shown, or "None" if there isn't one. |
-| **Topics** | One to three topics from the index's topic list. |
+| **Topics** | One to three topics from the topic list (see Topics below). |
 | **Audience** | Who it's written for, when the post makes that clear (a role, a team, a company size). Otherwise, "General." |
 | **Main point** | One sentence giving the post's argument or takeaway, in its own words where possible. |
 | **CTA** | The call to action at the end of the post, verbatim, or "None" if there isn't one. |
@@ -28,11 +28,11 @@ Don't index category pages, tag pages, author pages, or blog index pages. They l
 
 ## Topics
 
-Topics make the index searchable ("what do we have on month-end close?"). The Blog and Other sections share one topic list.
+Topics make the index searchable ("what do we have on month-end close?"). The Blog and [Other](../other/) indexes use the same topic names.
 
 - **Build the list from the first pass.** Read the first 20 or so posts, write down the subjects that keep coming up, and turn them into 8 to 15 short topic names.
 - **Reuse topics instead of inventing new ones for each post.** Add a topic only when several posts need one the list doesn't have.
-- **Keep the count.** The Topics section of the index lists each topic and how many pieces carry it. It shows at a glance what the company writes about most and what it never writes about.
+- **Keep the count.** The Topics table at the bottom of `blog.md` lists each topic and how many posts carry it, and `other.md` has its own. It shows at a glance what the company writes about most and what it never writes about.
 
 ## What to skip
 
@@ -40,11 +40,11 @@ Topics make the index searchable ("what do we have on month-end close?"). The Bl
 - Posts with no real content, such as a single image or a redirect.
 - Hiring and careers posts.
 
-Add every skip to the index's Skipped list with a one-line reason.
+Add every skip to [skipped.md](../skipped.md) with a one-line reason.
 
 ## Weekly update
 
-1. Read the sitemap or feed for anything published or updated since the index's `Last updated` date.
+1. Read the sitemap or feed for anything published or updated since the `Last updated` date at the top of `blog.md`.
 2. Add a row for each new post, using the existing topic list.
 3. For a post that was updated, refresh its row and its `Last checked` date.
 4. Update the topic counts.

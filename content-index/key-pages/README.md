@@ -1,5 +1,7 @@
 # Key pages
 
+The key pages index is `key-pages.md`, built from [key-pages-template.md](key-pages-template.md). See [key-pages-example.md](key-pages-example.md) for a finished one.
+
 ## What is a key page?
 
 A key page is one of the few pages that carry a company's core message: what it is, who it's for, what it costs, and how to buy. Buyers read them before they talk to sales, and AI tools quote them when someone asks about the company. If a key page changes, the company's message has changed.
@@ -14,7 +16,7 @@ There are exactly five kinds of key page:
 | **Pricing page** | The page that lists plans and prices. | `/pricing`, or the "Pricing" link in the nav. |
 | **Demo request or sign-up page** | The page behind the main CTA, where a buyer asks for a demo or creates an account. | Follow the main CTA button ("Book a demo," "Get started," "Start free trial"). |
 
-**Nothing else is a key page.** The about page, comparison pages, and docs go under Other ([other-content.md](other-content.md)). The customers page and case studies go under Customer proof ([customer-proof.md](customer-proof.md)).
+**Nothing else is a key page.** The about page, comparison pages, and docs go under [Other](../other/). The customers page and case studies go under [Customer proof](../customer-proof/).
 
 ## How to parse each key page
 

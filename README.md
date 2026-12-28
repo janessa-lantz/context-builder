@@ -39,14 +39,14 @@ competitors/
   watchlist.md             who to track and where to look
   <competitor>.md          one page per competitor (includes one fictional example)
 content-index/
-  README.md                how to build the first index and keep it current
-  key-pages.md             what a key page is, and how to parse each one (pricing included)
-  customer-proof.md        how to parse case studies, testimonials, logos, and results
-  blog.md                  how to parse the blog
-  product-releases.md      how to parse the changelog and launch announcements
-  other-content.md         how to parse guides, webinars, events, and everything else
-  index-template.md        the exact index format
-  content-index.md         the index itself (starts as a fictional example)
+  README.md                purpose, how to build the first index, and how to keep it current
+  key-pages/               homepage, product, solution, pricing, and demo or sign-up pages
+  customer-proof/          case studies, testimonials, logos, and results
+  blog/                    blog posts
+  product-releases/        the changelog and launch announcements
+  other/                   guides, webinars, events, and everything else
+  skipped.md               pages deliberately left out
+                           (each section folder: README.md guide, -template.md, -example.md)
 ```
 
 The earlier, larger version of this project (messaging canon, parser, analyzer, and design skills) is tagged [`v1`](https://github.com/janessa-lantz/context-builder/tree/v1).

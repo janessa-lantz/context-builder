@@ -1,20 +1,14 @@
-# Content index - [Company name]
+# Key pages - [Company name]
 
-**Domain:** [company.com, plus any separate blog, docs, or changelog domains]
-
-**Last full build:** [YYYY-MM-DD]
+**Domain:** [company.com]
 
 **Last updated:** [YYYY-MM-DD]
 
-**Counts:** [N] key pages · [N] customer proof · [N] blog posts · [N] product releases · [N] other · [N] skipped
+**Count:** [N] key pages
 
----
+Parse per [README.md](README.md).
 
-## Key pages
-
-Homepage, product pages, solution pages, pricing, and demo request or sign-up only. Parsed per [key-pages.md](key-pages.md). Quote exactly. When something isn't on the page, write "None on the page."
-
-### Homepage
+## Homepage
 
 **URL:** [URL] · **Checked:** [YYYY-MM-DD]
 
@@ -28,7 +22,7 @@ Homepage, product pages, solution pages, pricing, and demo request or sign-up on
 - **Nav:** [Products and solutions as listed]
 - **Changes:** [YYYY-MM-DD: what changed, old and new wording, or "None since first build."]
 
-### Product: [Product name]
+## Product: [Product name]
 
 **URL:** [URL] · **Checked:** [YYYY-MM-DD]
 
@@ -42,7 +36,7 @@ Homepage, product pages, solution pages, pricing, and demo request or sign-up on
 
 *(Repeat for each product page.)*
 
-### Solution: [Solution name]
+## Solution: [Solution name]
 
 **URL:** [URL] · **Checked:** [YYYY-MM-DD]
 
@@ -58,7 +52,7 @@ Homepage, product pages, solution pages, pricing, and demo request or sign-up on
 
 *(Repeat for each solution page.)*
 
-### Pricing
+## Pricing
 
 **URL:** [URL] · **Checked:** [YYYY-MM-DD]
 
@@ -74,7 +68,7 @@ Homepage, product pages, solution pages, pricing, and demo request or sign-up on
   - "[Question]": [One-line summary of the answer]
 - **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
 
-### Demo request or sign-up
+## Demo request or sign-up
 
 **URL:** [URL] · **Checked:** [YYYY-MM-DD]
 
@@ -83,61 +77,3 @@ Homepage, product pages, solution pages, pricing, and demo request or sign-up on
 - **Form fields:** [Fields, in order]
 - **What happens next:** [What the page says about the follow-up]
 - **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
-
----
-
-## Customer proof
-
-Parsed per [customer-proof.md](customer-proof.md). Grouped by customer, alphabetically.
-
-| Customer | Type | Industry | Size | Products | Proof | Where it appears | Published | Last checked |
-|----------|------|----------|------|----------|-------|------------------|-----------|--------------|
-| [Customer] | [type] | [Industry] | [Size] | [Products] | "[Result, quote, or Logo only]" | [URLs] | [YYYY-MM-DD] | [YYYY-MM-DD] |
-
----
-
-## Blog
-
-Parsed per [blog.md](blog.md). Newest first.
-
-| Title | URL | Type | Published | Author | Topics | Audience | Main point | CTA | Last checked |
-|-------|-----|------|-----------|--------|--------|----------|------------|-----|--------------|
-| [Title] | [URL] | [type] | [YYYY-MM-DD] | [Byline] | [topic, topic] | [Audience] | [One sentence] | "[CTA]" | [YYYY-MM-DD] |
-
----
-
-## Product releases
-
-Parsed per [product-releases.md](product-releases.md). Newest first.
-
-| Release | Date | Type | Product | What it does | Availability | Changelog | Announcement |
-|---------|------|------|---------|--------------|--------------|-----------|--------------|
-| [Release name] | [YYYY-MM-DD] | [type] | [Product] | "[Description]" | [Tiers, beta or GA] | [URL or None] | [URL or None] |
-
----
-
-## Other
-
-Parsed per [other-content.md](other-content.md). Newest first.
-
-| Title | URL | Type | Date | Topics | Audience | Main point | CTA | Last checked |
-|-------|-----|------|------|--------|----------|------------|-----|--------------|
-| [Title] | [URL] | [type] | [YYYY-MM-DD] | [topic, topic] | [Audience] | [One sentence] | "[CTA]" | [YYYY-MM-DD] |
-
----
-
-## Topics
-
-Shared by Blog and Other.
-
-| Topic | Pieces |
-|-------|--------|
-| [topic] | [N] |
-
----
-
-## Skipped
-
-| URL | Reason |
-|-----|--------|
-| [URL] | [One line] |
