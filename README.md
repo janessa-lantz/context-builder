@@ -28,6 +28,7 @@ sales-calls/
   README.md                how to run it, and the rules
   transcripts/             drop transcripts here
   summaries/               one summary per transcript
+  example/                 a fictional call, transcript and summary side by side
 competitors/
   template.md              the exact competitor page format
   README.md                the weekly run, signals, and rules

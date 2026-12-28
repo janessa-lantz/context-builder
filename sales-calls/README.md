@@ -2,6 +2,10 @@
 
 Every sales call becomes one summary in the same format, so a quarter of calls can be read side by side.
 
+## See an example first
+
+[example/](example/) has a fictional call: the [raw transcript](example/2026-11-12-globex-transcript.md) and the [summary](example/2026-11-12-globex-summary.md) the agent writes from it. Read the two side by side to see exactly how a call gets structured. Delete the folder when you set up your own copy.
+
 ## How to run it
 
 1. Drop the transcript into [transcripts/](transcripts/), named `YYYY-MM-DD-account-name.md` (any source works: a call recorder export, a meeting-notes tool, or pasted text).
