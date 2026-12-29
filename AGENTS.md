@@ -4,7 +4,7 @@ You are an AI agent operating context-builder, in this repo or in a Notion works
 
 ## Set up
 
-If the person says **"Set up context-builder"** (or it has never been set up, meaning [jobs/config.md](jobs/config.md) still has placeholders), run [jobs/setup.md](jobs/setup.md). It asks whether to set up in GitHub or Notion, asks five questions, builds the first content index, drafts the canon, installs each job as a skill on your platform, and schedules the weekly run.
+If the person says **"Set up context-builder"** (or it has never been set up, meaning [jobs/config.md](jobs/config.md) still has placeholders), run [jobs/setup.md](jobs/setup.md). It asks whether to set up in GitHub or Notion, asks six questions, builds the first content index, drafts the canon, installs each job as a skill on your platform, and schedules the weekly run.
 
 ## Run a job
 
@@ -18,6 +18,8 @@ Every job is described in [jobs/](jobs/). Each file says when the job runs, what
 | "Build the content index" | [jobs/build-content-index.md](jobs/build-content-index.md) |
 | "Update the content index" | [jobs/update-content-index.md](jobs/update-content-index.md) |
 | "Find issues" | [jobs/find-issues.md](jobs/find-issues.md) |
+| "Suggest blog posts" | [jobs/suggest-blog-posts.md](jobs/suggest-blog-posts.md) |
+| "Suggest CEO posts," optionally with a lens or a slice ("objections," "for fintech," "last 30 days") | [jobs/suggest-ceo-posts.md](jobs/suggest-ceo-posts.md) |
 
 ## Rules for every job
 
@@ -30,4 +32,5 @@ Every job is described in [jobs/](jobs/). Each file says when the job runs, what
 - **The hub explains the system, never its state.** Counts, run dates, and progress go in the weekly report, not in the README, the config, or a Notion hub page.
 - **When the structure changes, update the jobs in the same pass.** Every job that reads or writes the changed item gets its Reads, Writes, Steps, and Done-when lines updated.
 - **Respect customer permissions.** Before using any customer proof, check the customer's row (Public name, Public logo, Public case study, Public video, and Notes), and never widen it.
-- **Stay client-agnostic in the shared files.** Real company names belong only in a deployment's data: transcripts, summaries, competitor pages, the content index, the canon, issues, reports, and config.
+- **Keep call details out of shared tools.** Anything that leaves the workspace, such as an idea in a social scheduling tool, carries no account names, call details, or relationship labels.
+- **Stay client-agnostic in the shared files.** Real company names belong only in a deployment's data: transcripts, summaries, competitor pages, the content index, the canon, issues, content ideas, reports, and config.

@@ -8,15 +8,17 @@ New here? Ask your agent to **"Set up context-builder."** It follows [setup.md](
 
 | Job | When | What it does |
 |-----|------|--------------|
-| [setup](setup.md) | Once | Asks where context-builder should live and five questions, builds the structure, writes [config.md](config.md), builds the first content index, drafts the canon, fills the watchlist, and installs everything below. |
+| [setup](setup.md) | Once | Asks where context-builder should live and six questions, builds the structure, writes [config.md](config.md), builds the first content index, drafts the canon, fills the watchlist, and installs everything below. |
 | [build-content-index](build-content-index.md) | Once, during setup | Builds all five content-index sections from the company's site. |
-| [weekly-run](weekly-run.md) | Weekly, on the day in config | The main automation. It runs the four jobs below in order, then writes the report. |
+| [weekly-run](weekly-run.md) | Weekly, on the day in config | The main automation. It runs the jobs below in order, then writes the report. |
 | [parse-sales-calls](parse-sales-calls.md) | Weekly (step 1 of the weekly run), or on demand | Collects the week's transcripts and writes one summary per call. |
 | [competitor-update](competitor-update.md) | Weekly (step 2), or on demand | Adds this week's entry to every competitor page. |
 | [update-content-index](update-content-index.md) | Weekly (step 3), or on demand | Adds new content. The first run of each month also re-checks every key page. |
 | [find-issues](find-issues.md) | Weekly (step 4), or on demand | Updates the issues table from everything that changed this week. |
+| [suggest-blog-posts](suggest-blog-posts.md) | Weekly (step 5) if config turns it on, or on demand | Turns what buyers keep asking into blog ideas, adding evidence to existing ideas before creating new ones. |
+| [suggest-ceo-posts](suggest-ceo-posts.md) | Weekly (step 6) if config turns it on, or on demand | Drafts post ideas for the CEO from sales calls and the CEO's best-performing posts, in a folder or a social scheduling tool. |
 
-The order matters. Competitor updates read that week's sales-call summaries, and find-issues reads everything. That's why there's one weekly automation that runs the jobs in sequence, not four separate schedules. Each job is still its own skill, so a person can run any one of them by itself.
+The order matters. Competitor updates read that week's sales-call summaries, find-issues reads everything, and the two suggest jobs read the issues find-issues just updated. That's why there's one weekly automation that runs the jobs in sequence, not separate schedules. Each job is still its own skill, so a person can run any one of them by itself.
 
 ## What every job file contains
 
@@ -40,6 +42,7 @@ Platforms change quickly, so check what yours supports today:
 | Read and write the workspace | In GitHub, access to the repo with permission to commit and push: a cloud agent needs a connection to GitHub, and a desktop agent needs the local folder. In Notion, a Notion connection that can create and edit pages and databases. |
 | The web | Web search and page fetching, for competitor updates and the content index. |
 | A transcript source | A connector to the meeting-notes tool or call recorder, if config names one. Otherwise, transcripts are dropped into `sales-calls/transcripts/` by hand. |
+| A social scheduling tool | A connector that can read the CEO's posts and analytics and create ideas, only if config sends CEO post ideas there. Some of these connect only to a desktop agent, not a cloud schedule; if so, run suggest-ceo-posts by hand there. |
 | Email or Slack | A connector that can send email or post to Slack, only if config turns them on. |
 
 **If your platform can't do something,** say so during setup. Don't work around it. The most common gap is a schedule that can't write to the workspace. If that's the case, use the fallback below.

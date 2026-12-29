@@ -23,6 +23,8 @@ The repo is the structure. Every folder holds a README, a template, an example, 
 | Blog, product releases, other | `<section>.md` in each content-index folder |
 | Canon | `canon/canon.md` |
 | Issues | `issues/issues.md` |
+| Blog ideas | `content-ideas/blog/<key>.md`, one file per idea, or the content library config names |
+| CEO post ideas | `content-ideas/ceo-posts/<key>.md`, one file per idea, or the social scheduling tool config names |
 | Reports | `reports/YYYY-MM-DD.md` |
 
 ## How things are shown

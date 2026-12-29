@@ -7,6 +7,7 @@ This is a lightweight collection of templates and skills to help marketing teams
 3. **[Content index](content-index/)**: a record of what the company has published and the key messages. This is what context-builder uses to find gaps (without burning through tons of tokens every time). One important index here is customer proof, with one row per customer, which tracks exactly what you're allowed to use in public. 
 4. **[Canon](canon/)**: your approved messaging (point of view, positioning, value proposition, differentiators, ICP, and pricing) in one place. An agent drafts it from your key website pages during setup, and after that only you edit it. It's the standard everything else is checked against.
 5. **[Issues](issues/)**: one table that checks sales calls, competitors, and the content index against the canon and surfaces content and messaging that's mismatched, missing, or misaligned.
+6. **[Content ideas](content-ideas/)** (optional): blog ideas and post ideas for your CEO, built from what buyers keep saying on calls. Each idea collects evidence week after week, so you can see which topics the market keeps asking for. CEO post ideas can go straight into a social scheduling tool, and the job can look at which of the CEO's posts performed best and find new quotes and data for a fresh take.
 
 
 ## Why it exists
@@ -23,9 +24,13 @@ flowchart LR
     index["Content index<br/>what's already published"] --> issues["Issues<br/>mismatched, missing, misaligned"]
     canon["Canon<br/>what the company means to say"] --> issues
     issues --> report["Weekly report"]
+    calls --> ideas["Content ideas<br/>blog and CEO posts"]
+    issues --> ideas
+    index --> ideas
+    ideas --> report
 ```
 
-Sales calls and competitor scans show what the market is saying. The content index shows what the company has already published. The canon says what the company means to say. The issues table checks the first three against the canon and finds the gaps. A [weekly job](jobs/weekly-run.md) runs all of it in order and writes a [report](reports/report-example.md).
+Sales calls and competitor scans show what the market is saying. The content index shows what the company has already published. The canon says what the company means to say. The issues table checks the first three against the canon and finds the gaps. If they're turned on, the content-ideas jobs turn those gaps and the strongest lines from calls into blog and CEO post ideas. A [weekly job](jobs/weekly-run.md) runs all of it in order and writes a [report](reports/report-example.md).
 
 ## Meet the examples
 
@@ -34,6 +39,7 @@ Every folder has a template and a filled-in example, and the examples share one 
 - **Acme** is the company. It sells accounts-payable automation. The [content index examples](content-index/) describe its website, and the [canon example](canon/canon-example.md) is its approved messaging.
 - **Globex** is a prospect. Its discovery call is the [sales-call example](sales-calls/summaries/summary-example.md).
 - **Ledgerly** is Acme's competitor. Globex mentions it on the call, and it has its own [competitor page](competitors/competitor-example.md).
+- **Jordan Pike** is Acme's CEO. The [CEO post example](content-ideas/ceo-posts/ceo-post-example.md) is a fresh take on one of Jordan's posts, built from the Globex call.
 
 The [issues example](issues/issues-example.md) and the [report example](reports/report-example.md) are built entirely from the three. Start with the report to see what context-builder produces.
 
@@ -43,9 +49,9 @@ Context-builder can live in a GitHub repo or in Notion. The formats and rules ar
 
 1. **For GitHub,** click **Use this template** at the top of the GitHub page and create a **private** repo. Sales calls and customer proof don't belong in public. **For Notion,** you'll still point the agent at this repo for its instructions, and it builds everything in your Notion workspace.
 2. Point an AI agent at the repo (Claude, ChatGPT, Grok, or another that can read it). The agent reads [AGENTS.md](AGENTS.md) for its instructions.
-3. Say **"Set up context-builder."** The agent asks whether to set up in GitHub or Notion, asks five questions, builds the structure ([GitHub](jobs/setup-github.md) or [Notion](jobs/setup-notion.md)), builds your first content index, drafts your canon for you to review, installs each job as a skill, and schedules a weekly run that saves the updates and writes a [report](reports/). See [jobs/](jobs/) for what runs and when.
+3. Say **"Set up context-builder."** The agent asks whether to set up in GitHub or Notion, asks six questions, builds the structure ([GitHub](jobs/setup-github.md) or [Notion](jobs/setup-notion.md)), builds your first content index, drafts your canon for you to review, installs each job as a skill, and schedules a weekly run that saves the updates and writes a [report](reports/). See [jobs/](jobs/) for what runs and when.
 
-You can also run any job by hand: "Parse the new sales calls," "Run the weekly competitor update," "Update the content index," or "Find issues."
+You can also run any job by hand: "Parse the new sales calls," "Run the weekly competitor update," "Update the content index," "Find issues," "Suggest blog posts," or "Suggest CEO posts."
 
 ## What's here
 
@@ -79,18 +85,24 @@ issues/
   README.md                the three kinds of issue, the run, and the rules
   issues-template.md       the exact table format
   issues-example.md        a finished table for Acme (fictional)
+content-ideas/
+  README.md                customers versus prospects, qualified calls, signal, and the rules
+  blog/                    blog ideas, one file per idea (or in your content library)
+  ceo-posts/               CEO post ideas and the ways to find topics (or in your social tool)
 jobs/
   README.md                the jobs, the run order, and how to install them on your platform
   config.md                the setup answers every job reads
   setup.md                 one-time setup, the same everywhere
   setup-github.md          where everything lives in a GitHub repo
   setup-notion.md          where everything lives in Notion
-  weekly-run.md            the scheduled automation that runs the four jobs below in order
+  weekly-run.md            the scheduled automation that runs the jobs below in order
   parse-sales-calls.md
   competitor-update.md
   build-content-index.md
   update-content-index.md
   find-issues.md
+  suggest-blog-posts.md
+  suggest-ceo-posts.md
 reports/
   README.md                what the weekly report contains
   report-template.md       the exact report format
