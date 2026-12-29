@@ -34,7 +34,6 @@ Label every call before using it. What a customer says about the company itself 
 | **Customer's customer** | A call with a customer's own client, such as an onboarding call the company joins. | Problems in that business. Only the company's customer is named, and only in private evidence. |
 
 - **Never use what a customer says about the company** (price, contract, renewal, usage, support, or roadmap) as evidence for an idea, even reworded as a general trend. On a renewal or negotiation call, treat everything commercial this way.
-- **A customer's own deals are fine.** A customer describing a deal with its own prospect is evidence. Its deal with the company is not.
 - **Account feedback goes in the report.** If a topic rests on what a customer says about the company, don't create an idea or add evidence. List it in the report under "Account feedback (not content)" for a person to pass on.
 - **Praise is proof, not a topic.** A customer saying the product saved them time belongs in customer proof.
 - **When it's unclear,** check customer proof and the account's earlier summaries. If it's still unclear, treat the account as a prospect and say so under Limits.
