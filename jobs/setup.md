@@ -30,7 +30,7 @@
 - [ ] config.md has no placeholders left, except settings the person turned down.
 - [ ] Every competitor has a watchlist row with at least a homepage.
 - [ ] All five content-index sections exist as `<section>.md` files.
-- [ ] `canon/canon.md` exists, and every component is `draft` or `not defined`.
+- [ ] `canon/canon.md` exists, and every component is `draft`.
 - [ ] Each job is installed as a skill, and weekly-run is scheduled, or the person has agreed to the fallback.
 - [ ] The first weekly report is in [reports/](../reports/).
 

@@ -21,4 +21,4 @@
 
 ## Report
 
-Every new issue, every issue whose confidence went up, the open-issue count by kind, and the number of canon components still `draft` or `not defined`. Put `high` issues first.
+Every new issue, every issue whose confidence went up, the open-issue count by kind, and the number of canon components still `draft`. Put `high` issues first.

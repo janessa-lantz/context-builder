@@ -38,7 +38,7 @@ Each issue has exactly one kind. If a finding seems to fit two, pick the one tha
    - Does the market say this the way the canon says it? If the market uses different terms, or a competitor now claims the canon's ground, that's **mismatched**.
    - Does any entry in the content index answer it? If nothing does, that's **missing**.
    - Does this content-index entry agree with the canon, with the other pages, and with customer-proof authorization? If not, that's **misaligned**.
-   - If the comparison rests on a `draft` canon component, say so in the Evidence cell. If the market keeps raising something the canon leaves `not defined`, record that as **missing**, with "Canon" in the Affects cell.
+   - If the comparison rests on a `draft` canon component, say so in the Evidence cell. If the market keeps raising something the canon has nothing published for yet, record that as **missing**, with "Canon" in the Affects cell.
 3. **Update the table.** If a finding matches an existing open issue, add the new evidence and raise the confidence if the pattern has grown. If it matches nothing, add a new issue at `low`.
 4. **Leave closed issues closed.** Never reopen an `actioned` or `dismissed` issue. If the same problem comes back, open a new issue and mention the old ID.
 5. **Stamp the dates.** Set `Last updated` on every issue you touched, and `Last run` at the top of the file.

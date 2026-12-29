@@ -5,7 +5,7 @@ This is a lightweight collection of templates and skills to help marketing teams
 1. **[Sales calls](sales-calls/)**: Give context-builder your sales call transcripts (or connect a tool like Granola) and it will build clean, formatted summaries that pull information marketers care about
 2. **[Competitors](competitors/)**: Give context-builder your competitor list and it will track key changes on each one and alert you to the most important changes
 3. **[Content index](content-index/)**: a record of what the company has published and the key messages. This is what context-builder uses to find gaps (without burning through tons of tokens every time). One important index here is customer proof which provides a simple template to track what customer proof you are authorized to use in what contexts. 
-4. **[Canon](canon/)**: your approved messaging (positioning, value proposition, differentiators, ICP, proof points, pricing, and themes) in one file. An agent drafts it from your website during setup, and after that only you edit it. It's the standard everything else is checked against.
+4. **[Canon](canon/)**: your approved messaging (point of view, positioning, value proposition, differentiators, ICP, customer proof, and pricing) in one file. An agent drafts it from your published content during setup, and after that only you edit it. It's the standard everything else is checked against.
 5. **[Issues](issues/)**: one table that checks sales calls, competitors, and the content index against the canon and surfaces content and messaging that's mismatched, missing, or misaligned.
 
 
@@ -69,7 +69,7 @@ content-index/
   skipped.md               pages deliberately left out
                            (each section folder: README.md guide, -template.md, -example.md)
 canon/
-  README.md                the twelve components and how the first draft is made
+  README.md                the eleven components, their format, and how the first draft is made
   canon-template.md        the exact format
   canon-example.md         Acme's approved messaging (fictional)
   canon.md                 the live canon, drafted at setup, edited only by people
