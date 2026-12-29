@@ -23,10 +23,10 @@ The [weekly-run](../jobs/weekly-run.md) job writes each report in the format of 
 - **This week:** three to five bullets on what matters most. The person reading should be able to stop here.
 - **Needs a human:** anything the agent couldn't or shouldn't decide: customer proof that needs approval, canon components still waiting for review, a connector that failed, a `high` issue to act on.
 - **One section per job,** built from each job's Report notes.
-- **Run log:** each job's status and commit message.
+- **Run log:** each job's status and save message (the commit message, in GitHub).
 
 ## Rules
 
 - **Lead with what changed,** not with what was checked. A quiet week says so in one line.
-- **Link everything** to the file in the repo where the detail lives.
+- **Link everything** to the file or page where the detail lives.
 - **Never leave out a failure.** If a job failed, the run log says what failed and why.

@@ -4,10 +4,6 @@
 
 **Domain:** acme.example.com
 
-**Last updated:** 2026-11-23
-
-**Count:** 4 product releases
-
 | Release | Date | Type | Product | What it does | Availability | Changelog | Announcement |
 |---------|------|------|---------|--------------|--------------|-----------|--------------|
 | Mobile approvals | 2026-11-04 | feature | Approve | "Approvers can now review and approve invoices from their phones." | Growth and Enterprise, GA | https://acme.example.com/changelog#2026-11-04 | https://acme.example.com/blog/mobile-approvals |

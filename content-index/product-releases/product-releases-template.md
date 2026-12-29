@@ -2,10 +2,6 @@
 
 **Domain:** [company.com]
 
-**Last updated:** [YYYY-MM-DD]
-
-**Count:** [N] product releases
-
 Parse per [README.md](README.md). Newest first.
 
 | Release | Date | Type | Product | What it does | Availability | Changelog | Announcement |

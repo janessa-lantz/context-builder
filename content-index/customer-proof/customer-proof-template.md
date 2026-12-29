@@ -1,13 +1,19 @@
 # Customer proof - [Company name]
 
-**Domain:** [company.com]
+One row per customer, alphabetical. Built per [README.md](README.md). Check the row before using any proof.
 
-**Last updated:** [YYYY-MM-DD]
+| Customer | Active | Public name | Public logo | Public case study | Public video | Notes |
+|----------|--------|-------------|-------------|-------------------|--------------|-------|
+| [Customer] | [yes, no, or unknown] | [yes or no] | [yes or no] | [URL, or blank] | [URL, or blank] | [No approval on record. / What was approved, by whom, and when.] [Required naming.] [Placement rules.] [What the website shows today.] |
 
-**Count:** [N] customer proof entries
+## Assets
 
-Parse per [README.md](README.md). Grouped by customer, alphabetically. Read the Authorization cell before using any proof.
+### [Customer]
 
-| Customer | Type | Industry | Size | Products | Proof | Authorization | Approval | Where it appears | Published | Last checked |
-|----------|------|----------|------|----------|-------|---------------|----------|------------------|-----------|--------------|
-| [Customer] | [type] | [Industry] | [Size] | [Products] | "[Result, quote, Name only, or Logo only]" | `[level]` · [Exactly how it can be used] | [Who approved, date, where the record lives, or "No record."] | [URLs, or "Not published" and the source file] | [YYYY-MM-DD] | [YYYY-MM-DD] |
+- **Case study:** [URL]
+- **Video:** [URL]
+- **Metrics:** [Metric, as published] ([every page it appears on])
+- **Testimonials:** [Text, without quotation marks] - [Name], [Title] ([every page it appears on])
+- **Logo placements:** [Every page that shows the logo]
+
+*(One Assets section for each customer with more than a logo.)*
