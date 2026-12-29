@@ -8,7 +8,7 @@ New here? Ask your agent to **"Set up context-builder."** It follows [setup.md](
 
 | Job | When | What it does |
 |-----|------|--------------|
-| [setup](setup.md) | Once | Asks five questions, writes [config.md](config.md), builds the first content index, fills the watchlist, and installs everything below. |
+| [setup](setup.md) | Once | Asks five questions, writes [config.md](config.md), builds the first content index, drafts the canon, fills the watchlist, and installs everything below. |
 | [build-content-index](build-content-index.md) | Once, during setup | Builds all five content-index sections from the company's site. |
 | [weekly-run](weekly-run.md) | Weekly, on the day in config | The main automation. It runs the four jobs below in order, then writes the report. |
 | [parse-sales-calls](parse-sales-calls.md) | Weekly (step 1 of the weekly run), or on demand | Collects the week's transcripts and writes one summary per call. |

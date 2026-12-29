@@ -6,7 +6,7 @@
 
 **Reads:** [jobs/](.), every folder README.
 
-**Writes:** [config.md](config.md), [competitors/watchlist.md](../competitors/watchlist.md), the five content-index sections, and the skills and schedule on the platform.
+**Writes:** [config.md](config.md), [competitors/watchlist.md](../competitors/watchlist.md), the five content-index sections, the first draft of [canon/canon.md](../canon/), and the skills and schedule on the platform.
 
 ## Steps
 
@@ -21,17 +21,19 @@
 4. **Check the connections.** For each thing the answers need (the transcript source, email, Slack, the web), check that you can use it. If you can't, tell the person what's missing and how to connect it, and record "Not connected" in config.
 5. **Fill the watchlist.** For each competitor, find its homepage, pricing page, and blog or changelog, and add a row to [competitors/watchlist.md](../competitors/watchlist.md).
 6. **Build the content index** with [build-content-index](build-content-index.md).
-7. **Install the jobs.** Create one skill per job file, and one schedule for [weekly-run](weekly-run.md) on the configured day and time. If the platform can't schedule a job that writes to the repo, explain the [fallback](README.md#installing-on-your-platform) and ask the person how they want to proceed.
-8. **Do a first run.** Run [weekly-run](weekly-run.md) once now, so the person sees a real report.
+7. **Draft the canon.** Follow "Drafting the first canon" in [canon/README.md](../canon/README.md). Then ask the person to review it, and tell them that agents won't edit it again.
+8. **Install the jobs.** Create one skill per job file, and one schedule for [weekly-run](weekly-run.md) on the configured day and time. If the platform can't schedule a job that writes to the repo, explain the [fallback](README.md#installing-on-your-platform) and ask the person how they want to proceed.
+9. **Do a first run.** Run [weekly-run](weekly-run.md) once now, so the person sees a real report.
 
 ## Done when
 
 - [ ] config.md has no placeholders left, except settings the person turned down.
 - [ ] Every competitor has a watchlist row with at least a homepage.
 - [ ] All five content-index sections exist as `<section>.md` files.
+- [ ] `canon/canon.md` exists, and every component is `draft` or `not defined`.
 - [ ] Each job is installed as a skill, and weekly-run is scheduled, or the person has agreed to the fallback.
 - [ ] The first weekly report is in [reports/](../reports/).
 
 ## Report
 
-Tell the person what was set up, what isn't connected yet, when the first scheduled run will happen, and where to find the first report.
+Tell the person what was set up, which canon components need their review, what isn't connected yet, when the first scheduled run will happen, and where to find the first report.

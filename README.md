@@ -5,7 +5,8 @@ This is a lightweight collection of templates and skills to help marketing teams
 1. **[Sales calls](sales-calls/)**: Give context-builder your sales call transcripts (or connect a tool like Granola) and it will build clean, formatted summaries that pull information marketers care about
 2. **[Competitors](competitors/)**: Give context-builder your competitor list and it will track key changes on each one and alert you to the most important changes
 3. **[Content index](content-index/)**: a record of what the company has published and the key messages. This is what context-builder uses to find gaps (without burning through tons of tokens every time). One important index here is customer proof which provides a simple template to track what customer proof you are authorized to use in what contexts. 
-4. **[Issues](issues/)**: one table that scans across the other three and surfaces content and messaging that's mismatched, missing, or misaligned.
+4. **[Canon](canon/)**: your approved messaging (positioning, value proposition, differentiators, ICP, proof points, pricing, and themes) in one file. An agent drafts it from your website during setup, and after that only you edit it. It's the standard everything else is checked against.
+5. **[Issues](issues/)**: one table that checks sales calls, competitors, and the content index against the canon and surfaces content and messaging that's mismatched, missing, or misaligned.
 
 
 ## Why it exists
@@ -20,16 +21,17 @@ flowchart LR
     calls --> competitors["Competitors<br/>a weekly log per competitor"]
     competitors --> issues
     index["Content index<br/>what's already published"] --> issues["Issues<br/>mismatched, missing, misaligned"]
+    canon["Canon<br/>what the company means to say"] --> issues
     issues --> report["Weekly report"]
 ```
 
-Sales calls and competitor scans show what the market is saying. The content index shows what the company has already published. The issues table compares the two and finds the gaps. A [weekly job](jobs/weekly-run.md) runs all of it in order and writes a [report](reports/report-example.md).
+Sales calls and competitor scans show what the market is saying. The content index shows what the company has already published. The canon says what the company means to say. The issues table checks the first three against the canon and finds the gaps. A [weekly job](jobs/weekly-run.md) runs all of it in order and writes a [report](reports/report-example.md).
 
 ## Meet the examples
 
 Every folder has a template and a filled-in example, and the examples share one fictional cast, so they link to each other:
 
-- **Acme** is the company. It sells accounts-payable automation. The [content index examples](content-index/) describe its website.
+- **Acme** is the company. It sells accounts-payable automation. The [content index examples](content-index/) describe its website, and the [canon example](canon/canon-example.md) is its approved messaging.
 - **Globex** is a prospect. Its discovery call is the [sales-call example](sales-calls/summaries/summary-example.md).
 - **Ledgerly** is Acme's competitor. Globex mentions it on the call, and it has its own [competitor page](competitors/competitor-example.md).
 
@@ -39,7 +41,7 @@ The [issues example](issues/issues-example.md) and the [report example](reports/
 
 1. Click **Use this template** at the top of the GitHub page and create a **private** repo. Sales calls and customer proof don't belong in public.
 2. Point an AI agent at it (Claude, ChatGPT, Grok, or another that can read and write a repo). The agent reads [AGENTS.md](AGENTS.md) for its instructions.
-3. Say **"Set up context-builder."** The agent asks five questions, builds your first content index, installs each job as a skill, and schedules a weekly run that commits the updates and writes a [report](reports/). See [jobs/](jobs/) for what runs and when.
+3. Say **"Set up context-builder."** The agent asks five questions, builds your first content index, drafts your canon for you to review, installs each job as a skill, and schedules a weekly run that commits the updates and writes a [report](reports/). See [jobs/](jobs/) for what runs and when.
 
 You can also run any job by hand: "Parse the new sales calls," "Run the weekly competitor update," "Update the content index," or "Find issues."
 
@@ -66,6 +68,11 @@ content-index/
   other/                   guides, webinars, events, and everything else
   skipped.md               pages deliberately left out
                            (each section folder: README.md guide, -template.md, -example.md)
+canon/
+  README.md                the twelve components and how the first draft is made
+  canon-template.md        the exact format
+  canon-example.md         Acme's approved messaging (fictional)
+  canon.md                 the live canon, drafted at setup, edited only by people
 issues/
   README.md                the three kinds of issue, the run, and the rules
   issues-template.md       the exact table format
@@ -93,10 +100,11 @@ Every folder works the same way: a `README.md` that explains it, a `-template.md
 
 - **Job:** a piece of recurring work, such as parsing sales calls. Each job is a file in [jobs/](jobs/) that an agent installs as a skill. One scheduled job, the weekly run, runs the rest in order.
 - **Key page:** one of the five page types that carry a company's core message: the homepage, product pages, solution pages, pricing, and the demo-request or sign-up page.
+- **Canon:** the company's approved messaging. An agent drafts it once, and only people edit it after that. Issues are measured against it.
 - **Customer proof:** anything a customer has let the company say about them: a name, a logo, a quote, a result, a case study, a video, or a reference call.
 - **Authorization:** exactly how a piece of customer proof may be used: `public` (anywhere), `sales-only` (sales materials, never the website), `internal-only`, or `unknown`.
-- **Mismatched:** how the market talks about something doesn't match how the company talks about it.
+- **Mismatched:** how the market talks about something doesn't match the canon.
 - **Missing:** the market asks for something the company hasn't published.
-- **Misaligned:** the company's own content disagrees with itself.
+- **Misaligned:** the company's published content disagrees with the canon or with itself.
 
-The earlier, larger version of this project (messaging canon, parser, analyzer, and design skills) is tagged [`v1`](https://github.com/janessa-lantz/context-builder/tree/v1).
+The earlier, larger version of this project (the 24-component canon, parser, analyzer, and design skills) is tagged [`v1`](https://github.com/janessa-lantz/context-builder/tree/v1).

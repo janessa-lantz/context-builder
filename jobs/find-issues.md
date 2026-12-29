@@ -4,7 +4,7 @@
 
 **Needs:** Read and write access to the repo.
 
-**Reads:** [issues/README.md](../issues/README.md), [issues-template.md](../issues/issues-template.md), `issues/issues.md`, and everything the other jobs changed this week.
+**Reads:** [issues/README.md](../issues/README.md), [issues-template.md](../issues/issues-template.md), `issues/issues.md`, [canon/canon.md](../canon/), and everything the other jobs changed this week.
 
 **Writes:** `issues/issues.md`. On the first run, it creates the file from the template.
 
@@ -17,8 +17,8 @@
 
 - [ ] Every new or updated issue links to its evidence.
 - [ ] `Last run` is set to today.
-- [ ] No other folder was edited.
+- [ ] No other folder was edited, including the canon.
 
 ## Report
 
-Every new issue, every issue whose confidence went up, and the open-issue count by kind. Put `high` issues first.
+Every new issue, every issue whose confidence went up, the open-issue count by kind, and the number of canon components still `draft` or `not defined`. Put `high` issues first.
