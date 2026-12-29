@@ -39,6 +39,17 @@ No new calls this week. (The Globex discovery call was parsed on 2026-11-12. See
 - **Open:** 2 mismatched · 2 missing · 3 misaligned
 - **Canon components waiting for review:** 2
 
+## Content ideas
+
+- **Blog, new:** Quiet week. No new calls, and no new or strengthened issue asks for a post.
+- **Blog, evidence added:** None. The open idea "How do you get invoice approvals from people who never sit at a desk?" is still low, on one account. ([idea](../content-ideas/blog/blog-idea-example.md))
+- **Blog, skipped as covered:** Cutting month-end close to five days: "How to cut month-end close from 9 days to 5."
+- **CEO posts, lenses:** Said it and it landed, Recent-batch sweep, Fresh take on a winner, and Industry: nothing found, since no industry has three qualified calls yet. Next rotating lens: Job title.
+- **CEO posts, fresh-take check:** "Hiring isn't an AP strategy" (6.1%): new material from the Globex call, and its 30-day wait ended on 2026-11-21.
+- **CEO posts, new:** LinkedIn: The AP team already knows it's the bottleneck (low, Fresh take on a winner): "Ask an AP team why month-end close runs long, and they won't tell you they're understaffed." ([idea](../content-ideas/ceo-posts/ceo-post-example.md))
+- **CEO posts, evidence added:** None.
+- **Account feedback (not content):** None.
+
 ## Run log
 
 | Job | Status | Save message |
@@ -47,3 +58,5 @@ No new calls this week. (The Globex discovery call was parsed on 2026-11-12. See
 | competitor-update | done | `competitor-update 2026-11-23: 1 competitors, 3 changes` |
 | update-content-index | done | `update-content-index 2026-11-23: 1 new, 1 changed` |
 | find-issues | done | `find-issues 2026-11-23: 3 new, 1 updated` |
+| suggest-blog-posts | done | `suggest-blog-posts 2026-11-23: 0 new, 0 updated` |
+| suggest-ceo-posts | done. Rotating lens: Industry | `suggest-ceo-posts 2026-11-23: 1 new, 0 updated` |

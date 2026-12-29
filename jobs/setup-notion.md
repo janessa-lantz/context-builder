@@ -31,6 +31,8 @@ Under a **Databases** heading on the hub, list each one as a link to a full-page
 | Blog, Product Releases, Other | One database each, with the columns from each section's template as properties. |
 | Canon | A page, linked under Databases. |
 | Issues | A database, one row per issue. |
+| Blog Ideas | A database, one row per idea, with the idea as the row's page. If the team already keeps a content library, ideas go there as rows instead, using its existing fields and statuses, and the library is linked with a plain mention. |
+| CEO Post Ideas | A database, one row per idea, with the idea as the row's page. If config sends ideas to a social scheduling tool, there's no database: list the tool on the hub instead. |
 | Reports | A database, one row per weekly report. |
 
 A database the team owns elsewhere, such as a content library, is linked with a plain mention. Don't add notes about where it lives.
