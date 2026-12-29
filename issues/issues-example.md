@@ -2,10 +2,6 @@
 
 > **Fictional example.** Acme is a made-up company, and every issue below is built from the other fictional examples in this repo: the [Globex sales call](../sales-calls/summaries/summary-example.md), the [Ledgerly competitor page](../competitors/competitor-example.md), the Acme [content index](../content-index/), and the Acme [canon](../canon/canon-example.md). It's in the format of [issues-template.md](issues-template.md). It's reference only, and the jobs never read it as data.
 
-**Last run:** 2026-11-23
-
-**Open:** 7 · **Actioned:** 1 · **Dismissed:** 0
-
 | ID | Kind | Issue | Evidence | Sources | Confidence | Affects | Suggested fix | Status | First seen | Last updated |
 |----|------|-------|----------|---------|------------|---------|---------------|--------|------------|--------------|
 | iss-004 | misaligned | Wayne Logistics proof appears on the website, but its customer-proof row allows neither the name nor the logo in public. | [Customer proof](../content-index/customer-proof/customer-proof-example.md), Wayne Logistics: Public name and Public logo are `no`, and Notes say the MSA (section 12.3) limits the logo and the 11-entity result to sales decks and proposals. The [homepage](https://acme.example.com) logo bar shows the logo, and the [multi-entity solution page](https://acme.example.com/solutions/multi-entity) shows "Wayne Logistics runs AP for 11 entities on Acme." | content-index | high | Homepage logo bar; Solution: Multi-entity finance teams | Take both off the website, or get the customer's written approval for public use. | open | 2026-11-02 | 2026-11-02 |

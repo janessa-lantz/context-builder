@@ -23,7 +23,7 @@
 
 ## Content index
 
-- **New:** [N] key pages · [N] customer proof · [N] blog · [N] product releases · [N] other
+- **New:** [N] customer proof · [N] blog · [N] product releases · [N] other
 - **Key-page changes:** [Page]: "[old wording]" → "[new wording]", or "None."
 - **Key pages added or removed:** [Pages, or "None."]
 - **New customer proof with no approval on record:** [Customers, or "None."]
@@ -33,10 +33,11 @@
 - **New:** [iss-NNN] ([kind], [confidence]): [the issue]
 - **Confidence up:** [iss-NNN], [from] → [to]: [the issue]
 - **Open:** [N] mismatched · [N] missing · [N] misaligned
+- **Canon components waiting for review:** [N]
 
 ## Run log
 
-| Job | Status | Commit |
+| Job | Status | Save message |
 |-----|--------|--------|
 | parse-sales-calls | [done or failed: reason] | `[commit message]` |
 | competitor-update | [done or failed: reason] | `[commit message]` |

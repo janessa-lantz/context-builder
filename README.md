@@ -71,7 +71,7 @@ content-index/
   skipped.md               pages deliberately left out
                            (each section folder: README.md guide, -template.md, -example.md)
 canon/
-  README.md                the eleven components, their format, and how the first draft is made
+  README.md                the ten components, their format, and how the first draft is made
   canon-template.md        the exact format
   canon-example.md         Acme's approved messaging (fictional)
   canon.md                 the live canon, drafted at setup, edited only by people
@@ -105,7 +105,7 @@ Every folder works the same way: a `README.md` that explains it, a `-template.md
 - **Job:** a piece of recurring work, such as parsing sales calls. Each job is a file in [jobs/](jobs/) that an agent installs as a skill. One scheduled job, the weekly run, runs the rest in order.
 - **Key page:** a page that states the company's core messaging: the homepage, product pages, pricing, the demo page, solution pages by team and by industry, and the announcements the canon cites.
 - **Canon:** the company's approved messaging. An agent drafts it once, and only people edit it after that. Issues are measured against it.
-- **Customer proof:** anything a customer has let the company say about them: a name, a logo, a quote, a result, a case study, a video, or a reference call.
+- **Customer proof:** what the website shows about a customer: its name, logo, quotes, metrics, case studies, and videos. One row per customer.
 - **Customer permissions:** what a customer allows in public, recorded on its customer-proof row: Public name, Public logo, Public case study, Public video, and Notes.
 - **Mismatched:** how the market talks about something doesn't match the canon.
 - **Missing:** the market asks for something the company hasn't published.

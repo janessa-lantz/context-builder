@@ -29,7 +29,7 @@ canon.md                the live canon, drafted during setup
 | | **products** | Each product, in one line, and how they fit together. | The current product pages. |
 | | **value-proposition** | The homepage's key messages, each with the customer results that prove it. | See [Value proposition](#value-proposition). |
 | | **differentiators** | The few things the company does that competitors don't, each with the customer stories behind it. | See [Differentiators](#differentiators). |
-| Who it's for | **icp** | The accounts the company sells to: size, industry, systems, and the trigger that starts a search. | Solution pages, pricing, and case studies. |
+| Who it's for | **icp** | The accounts the company sells to: size, industry, systems, and the trigger that starts a search. | Solution pages and pricing. |
 | | **buying-committee** | Each role in the deal: title, what they care about, and their usual objection. | Solution pages. |
 | Pricing | **pricing-and-packaging** | How the company charges, the tiers, and what changes between them. | The pricing page. |
 

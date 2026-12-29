@@ -25,7 +25,7 @@ Every job is described in [jobs/](jobs/). Each file says when the job runs, what
 - **Never write into a template or an `-example.md` file.**
 - **Never edit the canon after setup.** [canon/canon.md](canon/) belongs to a person. If it looks wrong or out of date, record an issue.
 - **Say what's missing.** Write "Not discussed," "Quiet week," or "None on the page" rather than leaving a gap or filling it with a guess.
-- **Quote exactly.** A quote is word for word from the source, and every claim has a source.
+- **Keep the source's wording.** Quoted wording is word for word from the source, and every claim has a source. The canon and customer-proof testimonials keep the exact wording but drop the quotation marks.
 - **Save the way the workspace's setup file says:** in GitHub, one commit per job straight to main ([setup-github.md](jobs/setup-github.md#saving-changes)); in Notion, save the page or row ([setup-notion.md](jobs/setup-notion.md#saving-changes)).
 - **The hub explains the system, never its state.** Counts, run dates, and progress go in the weekly report, not in the README, the config, or a Notion hub page.
 - **When the structure changes, update the jobs in the same pass.** Every job that reads or writes the changed item gets its Reads, Writes, Steps, and Done-when lines updated.

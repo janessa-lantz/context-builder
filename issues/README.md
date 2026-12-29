@@ -30,7 +30,7 @@ Each issue has exactly one kind. If a finding seems to fit two, pick the one tha
 
 ## The run
 
-1. **Gather what's new** since the `Last run` date at the top of `issues.md`:
+1. **Gather what's new** since the last run, meaning the date of the most recent weekly report:
    - **Sales-call summaries:** read Identify Pain, Decision Criteria, Competition, Killer Quotes, and the marketing topics.
    - **Competitor weekly entries:** read every row, especially `messaging`, `product`, `pricing`, and `buyer`.
    - **Content index changes:** read new or changed entries in every section, the key-page wording changes in update-content-index's report from this run, and new or changed customer-proof rows.
@@ -41,7 +41,7 @@ Each issue has exactly one kind. If a finding seems to fit two, pick the one tha
    - If the comparison rests on a `draft` canon component, say so in the Evidence cell. If the market keeps raising something the canon has nothing published for yet, record that as **missing**, with "Canon" in the Affects cell.
 3. **Update the table.** If a finding matches an existing open issue, add the new evidence and raise the confidence if the pattern has grown. If it matches nothing, add a new issue at `low`.
 4. **Leave closed issues closed.** Never reopen an `actioned` or `dismissed` issue. If the same problem comes back, open a new issue and mention the old ID.
-5. **Stamp the dates.** Set `Last updated` on every issue you touched, and `Last run` at the top of the file.
+5. **Stamp the dates.** Set `Last updated` on every issue you touched. Counts by kind and status go in the weekly report, not on the table.
 
 ## The row for each issue
 
@@ -50,7 +50,7 @@ Each issue has exactly one kind. If a finding seems to fit two, pick the one tha
 | **ID** | `iss-NNN`, numbered in order. Never reuse an ID. |
 | **Kind** | `mismatched`, `missing`, or `misaligned`. |
 | **Issue** | One sentence that names the gap or conflict. |
-| **Evidence** | Links to every source: sales-call summaries (with the section), competitor pages (with the week), and content-index entries. Quote the key words. |
+| **Evidence** | Links to every source: sales-call summaries (with the section), competitor pages (with the week), content-index entries or live pages, and canon components. Quote the key words. |
 | **Sources** | Which folders the evidence comes from: `sales-calls`, `competitors`, `content-index`, `canon`. |
 | **Confidence** | `low`, `medium`, or `high` (see below). |
 | **Affects** | The page, content-index entry, or canon component that would change if this were fixed, or "New content" for a missing issue. |
@@ -63,7 +63,7 @@ Each issue has exactly one kind. If a finding seems to fit two, pick the one tha
 
 - **low:** one piece of evidence so far. Watch for it again.
 - **medium:** two or three pieces of evidence, or evidence from two different folders.
-- **high:** four or more pieces of evidence, or evidence from all three folders. Also use `high` for a misaligned issue you can verify directly on the pages, such as two pages stating different prices.
+- **high:** four or more pieces of evidence, or evidence from three or more sources. Also use `high` for a misaligned issue you can verify directly on the pages, such as two pages stating different prices.
 
 ## Rules
 
@@ -71,5 +71,5 @@ Each issue has exactly one kind. If a finding seems to fit two, pick the one tha
 - **Evidence or it doesn't go in.** Every issue links to at least one source. No issue comes from a hunch.
 - **Quote, don't paraphrase,** when the exact words are the point, as with a mismatched term or a conflicting price.
 - **Find problems, don't fix them.** The agent never edits a key page, a content-index entry, customer proof, or the canon to resolve an issue. It records the issue, and a human decides.
-- **Humans can seed issues.** A person can add a row by hand. The agent then looks for evidence in past summaries, competitor pages, and the content index, and tracks the issue from then on.
+- **Humans can seed issues.** A person can add a row by hand. The agent then looks for evidence in past summaries, competitor pages, the content index, and the canon, and tracks the issue from then on.
 - **Check customer permissions.** When an issue involves customer proof, check the customer's row: Public name, Public logo, Public case study, Public video, and Notes. Proof used beyond what its row allows is always a misaligned issue at `high`.

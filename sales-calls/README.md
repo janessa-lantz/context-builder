@@ -28,10 +28,10 @@ Read the [example transcript](transcripts/transcript-example.md) next to its [su
 - **Follow the template exactly.** Keep every heading, in order, even when the section is empty. Don't add sections.
 - **Say when something wasn't covered.** Use "Not discussed." or "Not identified." rather than leaving a section blank or guessing, so a reader knows you looked.
 - **Quote verbatim.** Killer Quotes are the prospect's exact words, never a paraphrase. Fix only obvious transcription errors, and say so.
-- **The prospect's words beat the seller's.** When the seller describes the product, record it as the seller's claim, under Interesting Tidbits if it's unconfirmed. Seller framing is not approved messaging.
+- **The prospect's words beat the seller's.** When the seller describes the product, record it as the seller's claim, under Interesting Tidbits if it's unconfirmed. Seller framing is not approved messaging; that lives in the [canon](../canon/).
 - **Every competitor goes under Competition**, including an internal build or "do nothing." Note what the prospect said about each one.
 - **One call per summary.** Never mention another call, customer, or prospect by name inside a summary, even when the link seems obvious. Patterns across calls belong in [issues](../issues/).
 - **How they heard about the company means first touch:** how they originally found the company, not how they got to this meeting.
 - **No invention.** If a MEDDPICC element wasn't said, don't infer it from the account's size or industry.
 - **Follow-ups need an owner and a date,** or say "No owner or date set."
-- **Private data.** Transcripts and summaries hold customer conversations. Keep them in a private copy of this repo, never in a public one.
+- **Private data.** Transcripts and summaries hold customer conversations. Keep them in a private workspace, never a public one.

@@ -4,10 +4,6 @@
 
 **Domain:** acme.example.com
 
-**Last updated:** 2026-11-23
-
-**Count:** 6 other pieces
-
 | Title | URL | Type | Date | Topics | Audience | Main point | CTA | Last checked |
 |-------|-----|------|------|--------|----------|------------|-----|--------------|
 | Acme at FinOps Summit 2026 | https://acme.example.com/events/finops-summit-2026 | event | 2026-10-20 | month-end close | Finance leaders | Booth and a session from the CEO on the 3-day close. | "Book a meeting at the summit" | 2026-11-02 |

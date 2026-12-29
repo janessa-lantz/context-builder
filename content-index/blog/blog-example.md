@@ -4,10 +4,6 @@
 
 **Domain:** acme.example.com
 
-**Last updated:** 2026-11-23
-
-**Count:** 4 blog posts
-
 | Title | URL | Type | Published | Author | Topics | Audience | Main point | CTA | Last checked |
 |-------|-----|------|-----------|--------|--------|----------|------------|-----|--------------|
 | How to cut month-end close from 9 days to 5 | https://acme.example.com/blog/close-9-to-5 | how-to | 2026-11-18 | Morgan Ellis | month-end close, AP bottlenecks | Controllers | Most of the days in a slow close come from AP, so fix invoice entry and approvals first. | "Download the close checklist" | 2026-11-23 |

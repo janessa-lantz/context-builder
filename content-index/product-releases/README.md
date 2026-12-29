@@ -34,7 +34,7 @@ One row per release. When a release has both a changelog entry and an announceme
 
 ## Weekly update
 
-1. Read the changelog and the blog or newsroom feed for anything since the `Last updated` date at the top of `product-releases.md`.
+1. Read the changelog and the blog or newsroom feed for anything since the last run.
 2. Add a row for each new release.
 3. When a beta release becomes generally available, update its Availability and add the date: "GA 2026-12-01 (beta 2026-10-15)."
 4. When a release changes a product page or the pricing page, re-check that key page.

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The content index records what the company has already published, so your agents can spot the gaps. It answers questions like "what's our pricing page saying right now?", "which customers can we point to?", and "do we have anything on this topic?" without anyone opening the website. When a sales call raises a question, objection, or use case, or a competitor run turns up a new claim, the agent checks the index to see whether the company already has content that answers it. If nothing in the index covers it, that's a gap worth filling.
+The content index records what the company has already published, so your agents can spot the gaps. It answers questions like "which pages carry our core message?", "which customers can we point to in public?", and "do we have anything on this topic?" without anyone crawling the website again. When a sales call raises a question, objection, or use case, or a competitor run turns up a new claim, the agent checks the index to see whether the company already has content that answers it. If nothing in the index covers it, that's a gap worth filling.
 
 ## What's in it
 
@@ -41,7 +41,6 @@ Each folder's `-example.md` file shows that section filled in for Acme, the same
 5. **Build customer proof,** one row per customer, following [customer-proof/README.md](customer-proof/README.md). Include the logos, metrics, and testimonials on the key pages.
 6. **Parse the blog, product releases, and other content,** following each folder's README. Build the topic list as you go, and use the same topic names in Blog and Other.
 7. **Record the skips.** Add every skipped URL to [skipped.md](skipped.md) with a one-line reason.
-8. **Finish the headers.** In the blog, product releases, and other sections, set `Last updated` and the count.
 
 A large site can have hundreds of pages. Parse the key pages, all the customer proof, the last 12 months of releases, and the 50 most recent blog posts first, then work back through the archive.
 
@@ -53,8 +52,8 @@ A large site can have hundreds of pages. Parse the key pages, all the customer p
 
 ## Rules
 
-- **Quote verbatim.** Headlines, claims, prices, results, and CTAs are copied exactly as published. A summary is labeled as one.
-- **Record what's there, not what should be.** If a page has no pricing or no named customers, write "None on the page." Don't fill gaps with assumptions, and don't list what's missing.
+- **Keep the published wording.** Titles, descriptions, metrics, and CTAs are copied exactly as published. A summary is labeled as one.
+- **Record what's there, not what should be.** If a field isn't on the page, write "None on the page" or "Not stated." Don't fill gaps with assumptions.
 - **One entry per piece, in one section.** A post that's also gated as a PDF is one entry, with both URLs.
 - **Every entry has a URL.** Blog, product releases, and other entries also have a date checked.
 - **Ignore content aimed only at bots.** Some sites show AI crawlers promotional blocks (credits, bonuses) that people never see. Leave them out.

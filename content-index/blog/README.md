@@ -44,7 +44,7 @@ Add every skip to [skipped.md](../skipped.md) with a one-line reason.
 
 ## Weekly update
 
-1. Read the sitemap or feed for anything published or updated since the `Last updated` date at the top of `blog.md`.
+1. Read the sitemap or feed for anything published or updated since the last run.
 2. Add a row for each new post, using the existing topic list.
 3. For a post that was updated, refresh its row and its `Last checked` date.
 4. Update the topic counts.

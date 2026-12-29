@@ -9,7 +9,6 @@ New here? Ask your agent to **"Set up context-builder."** It follows [setup.md](
 | Job | When | What it does |
 |-----|------|--------------|
 | [setup](setup.md) | Once | Asks where context-builder should live and five questions, builds the structure, writes [config.md](config.md), builds the first content index, drafts the canon, fills the watchlist, and installs everything below. |
-| [setup-github](setup-github.md), [setup-notion](setup-notion.md) | Once, during setup | Where each thing lives in that workspace, how it's shown, and how changes are saved. |
 | [build-content-index](build-content-index.md) | Once, during setup | Builds all five content-index sections from the company's site. |
 | [weekly-run](weekly-run.md) | Weekly, on the day in config | The main automation. It runs the four jobs below in order, then writes the report. |
 | [parse-sales-calls](parse-sales-calls.md) | Weekly (step 1 of the weekly run), or on demand | Collects the week's transcripts and writes one summary per call. |
@@ -30,7 +29,7 @@ The order matters. Competitor updates read that week's sales-call summaries, and
 
 ## Installing on your platform
 
-Install each job file as one skill on your platform, named after the file. Then create one schedule for **weekly-run**, on the day and time in [config.md](config.md). The other jobs need no schedule of their own.
+Install each job file in the table above as one skill on your platform, named after the file. [config.md](config.md), [setup-github.md](setup-github.md), and [setup-notion.md](setup-notion.md) are reference files that the jobs read, not skills. Then create one schedule for **weekly-run**, on the day and time in [config.md](config.md). The other jobs need no schedule of their own.
 
 Platforms change quickly, so check what yours supports today:
 

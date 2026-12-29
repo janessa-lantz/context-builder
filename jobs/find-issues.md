@@ -16,7 +16,7 @@
 ## Done when
 
 - [ ] Every new or updated issue links to its evidence.
-- [ ] `Last run` is set to today.
+- [ ] Every issue you touched has today's date under Last updated.
 - [ ] No other folder was edited, including the canon.
 
 ## Report

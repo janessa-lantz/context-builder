@@ -1,9 +1,5 @@
 # Issues - [Company name]
 
-**Last run:** [YYYY-MM-DD]
-
-**Open:** [N] · **Actioned:** [N] · **Dismissed:** [N]
-
 Built per [README.md](README.md). Open issues first, highest confidence first; closed issues at the bottom.
 
 | ID | Kind | Issue | Evidence | Sources | Confidence | Affects | Suggested fix | Status | First seen | Last updated |

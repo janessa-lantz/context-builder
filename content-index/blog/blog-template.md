@@ -2,10 +2,6 @@
 
 **Domain:** [company.com]
 
-**Last updated:** [YYYY-MM-DD]
-
-**Count:** [N] blog posts
-
 Parse per [README.md](README.md). Newest first.
 
 | Title | URL | Type | Published | Author | Topics | Audience | Main point | CTA | Last checked |

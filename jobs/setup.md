@@ -25,7 +25,7 @@ This file covers the steps that are the same everywhere. The workspace's setup f
 6. **Fill the watchlist.** For each competitor, find its homepage, pricing page, and blog or changelog, and add a row to the [competitor watchlist](../competitors/watchlist.md).
 7. **Build the content index** with [build-content-index](build-content-index.md): list the key pages, and build customer proof with one row per customer.
 8. **Draft the canon.** Follow "Drafting the first canon" in [canon/README.md](../canon/README.md). Then ask the person to review it, one component at a time, and tell them that agents won't edit it again.
-9. **Install the jobs.** Create one skill per job file, and one schedule for [weekly-run](weekly-run.md) on the configured day and time. If the platform can't schedule a job that writes to the workspace, explain the [fallback](README.md#installing-on-your-platform) and ask the person how they want to proceed.
+9. **Install the jobs.** Create one skill per job in [the jobs table](README.md#the-jobs), and one schedule for [weekly-run](weekly-run.md) on the configured day and time. If the platform can't schedule a job that writes to the workspace, explain the [fallback](README.md#installing-on-your-platform) and ask the person how they want to proceed.
 10. **Do a first run.** Run [weekly-run](weekly-run.md) once now, so the person sees a real report.
 
 ## Done when

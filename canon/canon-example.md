@@ -21,10 +21,10 @@ Finance teams can't hire their way out of the AP bottleneck. They have to match 
 ### positioning
 
 **Status:** 🟢 approved\
-**Source:** [Homepage](https://acme.example.com), H1 and subhead; [Acme vs. Ledgerly](https://acme.example.com/vs/ledgerly), hero\
+**Source:** [Homepage](https://acme.example.com), subhead; [Match](https://acme.example.com/product/match), hero\
 **Last reviewed:** 2026-11-20
 
-Acme automates accounts payable end to end for mid-market finance teams, so AP stops being the reason month-end close runs late. Capture is the easy part: Acme matches, approves, and syncs every invoice too.
+Acme automates accounts payable end to end, from invoice capture to three-way match to approval, so finance teams can stop being the bottleneck at month-end. Acme matches every invoice to its purchase order and receipt automatically, and flags only the exceptions.
 
 ### company-description
 
@@ -73,7 +73,7 @@ AP automation
 ### differentiators
 
 **Status:** 🟢 approved\
-**Source:** [Acme vs. Ledgerly](https://acme.example.com/vs/ledgerly), comparison table; [Match](https://acme.example.com/product/match), capabilities\
+**Source:** [Match](https://acme.example.com/product/match), capabilities; [Pricing](https://acme.example.com/pricing), tier table; [Multi-entity finance teams](https://acme.example.com/solutions/multi-entity), hero\
 **Last reviewed:** 2026-11-20
 
 - **Three-way PO match:** Acme matches invoice, PO, and receipt line by line, where capture-only tools stop at the invoice.
@@ -89,7 +89,7 @@ AP automation
 ### icp
 
 **Status:** 🟢 approved\
-**Source:** [Pricing](https://acme.example.com/pricing), tier descriptions; [Multi-entity finance teams](https://acme.example.com/solutions/multi-entity), hero; [Customers](https://acme.example.com/customers), case studies\
+**Source:** [Pricing](https://acme.example.com/pricing), tier descriptions; [Multi-entity finance teams](https://acme.example.com/solutions/multi-entity), hero\
 **Last reviewed:** 2026-11-20
 
 - **Size:** 200 to 2,000 employees, processing 500 or more invoices a month.
