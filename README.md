@@ -4,8 +4,8 @@ This is a lightweight collection of templates and skills to help marketing teams
 
 1. **[Sales calls](sales-calls/)**: Give context-builder your sales call transcripts (or connect a tool like Granola) and it will build clean, formatted summaries that pull information marketers care about
 2. **[Competitors](competitors/)**: Give context-builder your competitor list and it will track key changes on each one and alert you to the most important changes
-3. **[Content index](content-index/)**: a record of what the company has published and the key messages. This is what context-builder uses to find gaps (without burning through tons of tokens every time). One important index here is customer proof which provides a simple template to track what customer proof you are authorized to use in what contexts. 
-4. **[Canon](canon/)**: your approved messaging (point of view, positioning, value proposition, differentiators, ICP, customer proof, and pricing) in one file. An agent drafts it from your published content during setup, and after that only you edit it. It's the standard everything else is checked against.
+3. **[Content index](content-index/)**: a record of what the company has published and the key messages. This is what context-builder uses to find gaps (without burning through tons of tokens every time). One important index here is customer proof, with one row per customer, which tracks exactly what you're allowed to use in public. 
+4. **[Canon](canon/)**: your approved messaging (point of view, positioning, value proposition, differentiators, ICP, and pricing) in one place. An agent drafts it from your key website pages during setup, and after that only you edit it. It's the standard everything else is checked against.
 5. **[Issues](issues/)**: one table that checks sales calls, competitors, and the content index against the canon and surfaces content and messaging that's mismatched, missing, or misaligned.
 
 
@@ -39,9 +39,11 @@ The [issues example](issues/issues-example.md) and the [report example](reports/
 
 ## How to use it
 
-1. Click **Use this template** at the top of the GitHub page and create a **private** repo. Sales calls and customer proof don't belong in public.
-2. Point an AI agent at it (Claude, ChatGPT, Grok, or another that can read and write a repo). The agent reads [AGENTS.md](AGENTS.md) for its instructions.
-3. Say **"Set up context-builder."** The agent asks five questions, builds your first content index, drafts your canon for you to review, installs each job as a skill, and schedules a weekly run that commits the updates and writes a [report](reports/). See [jobs/](jobs/) for what runs and when.
+Context-builder can live in a GitHub repo or in Notion. The formats and rules are the same in both; only where things live changes.
+
+1. **For GitHub,** click **Use this template** at the top of the GitHub page and create a **private** repo. Sales calls and customer proof don't belong in public. **For Notion,** you'll still point the agent at this repo for its instructions, and it builds everything in your Notion workspace.
+2. Point an AI agent at the repo (Claude, ChatGPT, Grok, or another that can read it). The agent reads [AGENTS.md](AGENTS.md) for its instructions.
+3. Say **"Set up context-builder."** The agent asks whether to set up in GitHub or Notion, asks five questions, builds the structure ([GitHub](jobs/setup-github.md) or [Notion](jobs/setup-notion.md)), builds your first content index, drafts your canon for you to review, installs each job as a skill, and schedules a weekly run that saves the updates and writes a [report](reports/). See [jobs/](jobs/) for what runs and when.
 
 You can also run any job by hand: "Parse the new sales calls," "Run the weekly competitor update," "Update the content index," or "Find issues."
 
@@ -61,8 +63,8 @@ competitors/
   <competitor>.md          one page per competitor
 content-index/
   README.md                purpose, how to build the first index, and how to keep it current
-  key-pages/               homepage, product, solution, pricing, and demo or sign-up pages
-  customer-proof/          case studies, testimonials, logos, and results
+  key-pages/               a list of links to the pages that state the core messaging
+  customer-proof/          one row per customer: what can be used in public, and its assets
   blog/                    blog posts
   product-releases/        the changelog and launch announcements
   other/                   guides, webinars, events, and everything else
@@ -80,7 +82,9 @@ issues/
 jobs/
   README.md                the jobs, the run order, and how to install them on your platform
   config.md                the setup answers every job reads
-  setup.md                 one-time setup
+  setup.md                 one-time setup, the same everywhere
+  setup-github.md          where everything lives in a GitHub repo
+  setup-notion.md          where everything lives in Notion
   weekly-run.md            the scheduled automation that runs the four jobs below in order
   parse-sales-calls.md
   competitor-update.md
@@ -99,10 +103,10 @@ Every folder works the same way: a `README.md` that explains it, a `-template.md
 ## Glossary
 
 - **Job:** a piece of recurring work, such as parsing sales calls. Each job is a file in [jobs/](jobs/) that an agent installs as a skill. One scheduled job, the weekly run, runs the rest in order.
-- **Key page:** one of the five page types that carry a company's core message: the homepage, product pages, solution pages, pricing, and the demo-request or sign-up page.
+- **Key page:** a page that states the company's core messaging: the homepage, product pages, pricing, the demo page, solution pages by team and by industry, and the announcements the canon cites.
 - **Canon:** the company's approved messaging. An agent drafts it once, and only people edit it after that. Issues are measured against it.
 - **Customer proof:** anything a customer has let the company say about them: a name, a logo, a quote, a result, a case study, a video, or a reference call.
-- **Authorization:** exactly how a piece of customer proof may be used: `public` (anywhere), `sales-only` (sales materials, never the website), `internal-only`, or `unknown`.
+- **Customer permissions:** what a customer allows in public, recorded on its customer-proof row: Public name, Public logo, Public case study, Public video, and Notes.
 - **Mismatched:** how the market talks about something doesn't match the canon.
 - **Missing:** the market asks for something the company hasn't published.
 - **Misaligned:** the company's published content disagrees with the canon or with itself.

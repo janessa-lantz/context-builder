@@ -9,16 +9,16 @@ The canon belongs to a person. An agent drafts it once during setup, and after t
 ## What's in it
 
 ```
-canon-template.md       the exact format, with all eleven components
+canon-template.md       the exact format, with all ten components
 canon-example.md        a finished canon for Acme (fictional)
 canon.md                the live canon, drafted during setup
 ```
 
 ## See the example
 
-[canon-example.md](canon-example.md) is Acme's canon a few weeks after setup: nine components approved and two still in draft.
+[canon-example.md](canon-example.md) is Acme's canon a few weeks after setup: eight components approved and two still in draft.
 
-## The eleven components
+## The ten components
 
 | Group | Component | What it holds | Draft it from |
 |-------|-----------|---------------|---------------|
@@ -30,9 +30,16 @@ canon.md                the live canon, drafted during setup
 | | **value-proposition** | The homepage's key messages, each with the customer results that prove it. | See [Value proposition](#value-proposition). |
 | | **differentiators** | The few things the company does that competitors don't, each with the customer stories behind it. | See [Differentiators](#differentiators). |
 | Who it's for | **icp** | The accounts the company sells to: size, industry, systems, and the trigger that starts a search. | Solution pages, pricing, and case studies. |
-| | **buying-committee** | Each role in the deal: title, what they care about, and their usual objection. | Solution pages and sales-call summaries. |
-| Proof | **customer-proof** | One row per customer, saying exactly what can be used in public. | See [Customer proof](#customer-proof). |
+| | **buying-committee** | Each role in the deal: title, what they care about, and their usual objection. | Solution pages. |
 | Pricing | **pricing-and-packaging** | How the company charges, the tiers, and what changes between them. | The pricing page. |
+
+## The intro note
+
+The canon opens with one note that says how it was made and who approved it, and nothing else:
+
+> Agents draft this page from the company's key website pages. Each component's Source line links to the pages its wording came from. A person reviews every component and marks it approved.
+
+Leave out edit history, the dates of drafts and edits, and links to anything used to build it. The rules about who edits the canon belong in [AGENTS.md](../AGENTS.md) and the job files, not in this note.
 
 ## The component header
 
@@ -45,17 +52,17 @@ Every component opens with three lines, one under the other:
 ```
 
 - **Status:** `draft` or `approved`. Only a person approves a component, one component at a time. An agent never approves anything.
-- **Approved components** show a green dot, `**Status:** 🟢 approved`, and Last reviewed is the date it was approved.
+- **Approved components** are marked green, and Last reviewed is the date it was approved. [setup-github.md](../jobs/setup-github.md#how-things-are-shown) and [setup-notion.md](../jobs/setup-notion.md#the-canon-page) say how.
 - **Draft components** show plain `draft`, and Last reviewed is `Not yet`.
 - **Source:** link the exact page, then name the section the wording came from, such as "Homepage H1 and subhead" or "Pricing FAQ 4." For dated sources, such as blog posts and press releases, add the publish date. When a component draws on several pages, list each one.
-- **The count at the top of the file** (approved and draft) changes whenever a status does.
+- **No counts.** Nothing on the canon, or anywhere else, counts approved and draft components. Each component's status is the only record.
 
 ## What stays off the canon
 
 - **No discrepancy or audit notes.** A note like "the product page title still says X" goes in [issues](../issues/), never here.
 - **No commentary on how a component was put together,** such as "No single page states the ICP, so this is assembled from…".
 - **No quotation marks.** Keep the source's wording exactly, but drop the quote marks and any attribution on the line. The Source line is the only attribution.
-- **No proof section apart from the claims.** Proof goes under the claim it supports, in value-proposition and differentiators, plus the customer-proof table.
+- **No Proof section.** Proof goes under the claim it supports, in value-proposition and differentiators. What each customer allows lives in [customer proof](../content-index/customer-proof/), not here.
 
 ## Point of view
 
@@ -93,24 +100,6 @@ Every component opens with three lines, one under the other:
 - **No metrics.** The value proposition carries the numbers, and the differentiators carry the stories, so don't repeat a metric here.
 - **No public proof?** Write "No public customer story speaks to this yet." Never leave it blank.
 
-## Customer proof
-
-A table under the Proof heading, with one row per customer. It's a summary of public use, built from the [customer proof](../content-index/customer-proof/) section of the content index, which keeps the full authorization record.
-
-| Column | What goes in it |
-|--------|-----------------|
-| **Customer** | The company's name. |
-| **Active** | `yes`, `no`, or `unknown`: whether it's a current customer. |
-| **Public name** | `yes` or `no`: whether the name can be used in public. |
-| **Public logo** | `yes` or `no`: whether the logo can be used in public. |
-| **Public case study** | A link to the approved case study, or blank. |
-| **Public video** | A link to the approved video, or blank. |
-| **Notes** | How the name, logo, or story can be used: whether an approval is on record, any required naming (for example "Company (acquired by X)"), placement rules such as competitors that must never appear side by side, and what the website shows today. |
-
-- **Links go only to approved, published assets,** never to drafts or internal files.
-- **Include logo-only customers,** with only Public name and Public logo filled in.
-- **Fill the table only from public sources.** Never decide whether a customer is Active from confidential sales-call data. If no public source says, write `unknown`.
-
 ## Other formatting
 
 - **Link names that have their own pages.** When a component lists items with their own pages, such as the segments in the ICP, link each one.
@@ -131,4 +120,4 @@ During [setup](../jobs/setup.md), after the content index is built:
 - **Approval is a person's call,** one component at a time.
 - **Draft from published content, never from memory.** Every drafted line keeps the source's own wording.
 - **A draft still counts.** find-issues checks content against `draft` components too, and says so in the issue, so a person knows the comparison rests on unreviewed messaging.
-- **Respect authorization.** Nothing goes on the canon as public proof unless the content index marks it `public`.
+- **Respect customer permissions.** A customer appears on the canon only where its [customer proof](../content-index/customer-proof/) row allows public use.

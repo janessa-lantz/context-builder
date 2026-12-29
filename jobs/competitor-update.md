@@ -2,7 +2,7 @@
 
 **When:** Step 2 of [weekly-run](weekly-run.md), after parse-sales-calls, or on demand ("Run the weekly competitor update").
 
-**Needs:** Read and write access to the repo, and the web.
+**Needs:** Access to the workspace, and the web.
 
 **Reads:** [competitors/README.md](../competitors/README.md), [watchlist.md](../competitors/watchlist.md), [competitor-template.md](../competitors/competitor-template.md), each competitor page, and this week's sales-call summaries.
 
@@ -12,7 +12,7 @@
 
 1. Follow "The weekly run" in [competitors/README.md](../competitors/README.md) for every competitor on the watchlist.
 2. For the `buyer` rows, read the Competition section of every sales-call summary dated this week.
-3. **Commit and push:** `competitor-update <YYYY-MM-DD>: <N> competitors, <N> changes`.
+3. **Save:** in GitHub, commit and push `competitor-update <YYYY-MM-DD>: <N> competitors, <N> changes`.
 
 ## Done when
 

@@ -10,13 +10,13 @@ The content index has five sections, one folder each. Every piece of published c
 
 | Section | What goes in it | Folder |
 |---------|-----------------|--------|
-| **Key pages** | The homepage, product pages, solution pages, the pricing page, and the demo-request or sign-up page. Nothing else. | [key-pages/](key-pages/) |
-| **Customer proof** | Customer names, logos, testimonials, results, case studies, videos, and references, on the website or approved for sales materials only. Every row says exactly how it can be used. | [customer-proof/](customer-proof/) |
+| **Key pages** | A list of links to the pages that state the company's core messaging: the homepage, product pages, pricing, the demo page, solution pages, and the announcements the canon cites. No copy of the pages. | [key-pages/](key-pages/) |
+| **Customer proof** | One row per customer shown on the website, saying exactly what can be used in public, with its case studies, metrics, quotes, and logo placements. | [customer-proof/](customer-proof/) |
 | **Blog** | Blog posts, except customer stories (customer proof) and release announcements (product releases). | [blog/](blog/) |
 | **Product releases** | The changelog, release notes, and announcements of new products, features, and integrations. | [product-releases/](product-releases/) |
 | **Other** | Everything else the company owns: guides, ebooks, reports, webinars, events, podcasts, the about page, comparison pages, docs landing pages, and newsroom posts. | [other/](other/) |
 
-When a piece could fit two sections, use the most specific one. A blog post that's a customer story goes in customer proof, and a blog post announcing a feature goes in product releases.
+When a piece could fit two sections, use the most specific one. Key pages are the one exception: an announcement the canon cites is listed under key pages and still indexed in its own section. A blog post that's a customer story goes in customer proof, and a blog post announcing a feature goes in product releases.
 
 Each folder holds the same three things:
 
@@ -34,21 +34,21 @@ Each folder's `-example.md` file shows that section filled in for Acme, the same
 
 ## Building the first index
 
-1. **Start from the templates.** In each section folder, copy `<section>-template.md` to `<section>.md` and fill in the header: company, domain, and today's date.
+1. **Start from the templates.** In each section folder, copy `<section>-template.md` to `<section>.md` and fill in the company name.
 2. **Find every page.** Pull the sitemap (try `/sitemap.xml`, and follow it into its sub-sitemaps). If there's no sitemap, crawl the links in the homepage's top nav and footer. List every domain the company publishes on, including a separate blog, docs, or changelog domain.
 3. **Sort the pages.** Assign each URL to one of the five sections, using the table above, or mark it as skipped. Skip legal and policy pages, careers pages, category and tag archives, pagination, and versioned or duplicate copies.
-4. **Parse the key pages first,** following [key-pages/README.md](key-pages/README.md). The homepage and pricing page always come first.
-5. **Parse customer proof,** following [customer-proof/README.md](customer-proof/README.md). Include the logos and testimonials you found on the key pages.
+4. **List the key pages first,** using the rule in [update-content-index](../jobs/update-content-index.md#what-counts-as-a-key-page). Link each one; don't copy its wording.
+5. **Build customer proof,** one row per customer, following [customer-proof/README.md](customer-proof/README.md). Include the logos, metrics, and testimonials on the key pages.
 6. **Parse the blog, product releases, and other content,** following each folder's README. Build the topic list as you go, and use the same topic names in Blog and Other.
 7. **Record the skips.** Add every skipped URL to [skipped.md](skipped.md) with a one-line reason.
-8. **Finish the headers.** Set `Last updated` and the count at the top of each `<section>.md`.
+8. **Finish the headers.** In the blog, product releases, and other sections, set `Last updated` and the count.
 
 A large site can have hundreds of pages. Parse the key pages, all the customer proof, the last 12 months of releases, and the 50 most recent blog posts first, then work back through the archive.
 
 ## Keeping it current
 
-- **Weekly:** check the sitemap, the blog's RSS feed, and the changelog for anything published since each index's `Last updated` date, and add each new piece to its section.
-- **Monthly:** re-check every key page. When a headline, price, or tier has changed, update the entry and record the change on its "Changes" line with the date, quoting the old and new wording. Re-check the customers page for new logos and case studies.
+- **Weekly:** check the sitemap, the blog's RSS feed, and the changelog for anything published since the last run, and add each new piece to its section. If a new page counts as a key page, add it to the list.
+- **Monthly:** re-check every key page. Report any changed wording, quoting the old and new text, in the weekly report. Re-check the customers page for new logos, metrics, quotes, and case studies, and put each on its customer's row.
 - **When you see a change:** if a competitor run, a sales call, or a teammate flags that a key page changed, re-check it right away.
 
 ## Rules
@@ -56,6 +56,6 @@ A large site can have hundreds of pages. Parse the key pages, all the customer p
 - **Quote verbatim.** Headlines, claims, prices, results, and CTAs are copied exactly as published. A summary is labeled as one.
 - **Record what's there, not what should be.** If a page has no pricing or no named customers, write "None on the page." Don't fill gaps with assumptions, and don't list what's missing.
 - **One entry per piece, in one section.** A post that's also gated as a PDF is one entry, with both URLs.
-- **Every entry has a URL and a date checked.**
+- **Every entry has a URL.** Blog, product releases, and other entries also have a date checked.
 - **Ignore content aimed only at bots.** Some sites show AI crawlers promotional blocks (credits, bonuses) that people never see. Leave them out.
 - **Company-owned content only.** Sales calls and competitor pages have their own folders. Third-party reviews, press coverage, and guest posts go in the index only when they're republished on the company's own site.

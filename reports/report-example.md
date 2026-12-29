@@ -11,7 +11,7 @@
 
 ## Needs a human
 
-- **Customer proof on the website without permission:** the Wayne Logistics logo (homepage) and result (multi-entity solution page) are `sales-only` under the MSA. See [iss-004](../issues/issues-example.md).
+- **Customer proof on the website without permission:** the Wayne Logistics logo (homepage) and result (multi-entity solution page), which its customer-proof row limits to sales materials under the MSA. See [iss-004](../issues/issues-example.md).
 - **Customer proof with no approval on record:** the Wayne Logistics video. Confirm before using it anywhere new. See [customer proof](../content-index/customer-proof/customer-proof-example.md).
 
 ## Sales calls
@@ -27,7 +27,8 @@ No new calls this week. (The Globex discovery call was parsed on 2026-11-12. See
 
 - **New:** 0 key pages · 0 customer proof · 1 blog ("How to cut month-end close from 9 days to 5") · 0 product releases · 0 other
 - **Key-page changes:** Pricing: Starter "$1.50 per invoice" → "$1.25 per invoice, billed monthly."
-- **Customer proof waiting on authorization:** Wayne Logistics video (`unknown`).
+- **Key pages added or removed:** None.
+- **New customer proof with no approval on record:** None. (The Wayne Logistics video still has no approval on record; see above.)
 
 ## Issues
 

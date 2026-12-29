@@ -2,7 +2,7 @@
 
 **When:** Step 1 of [weekly-run](weekly-run.md), or on demand ("Parse the new sales calls," or a pasted transcript).
 
-**Needs:** Read and write access to the repo. A connector to the transcript source, if config names one.
+**Needs:** Access to the workspace. A connector to the transcript source, if config names one.
 
 **Reads:** [config.md](config.md), [sales-calls/README.md](../sales-calls/README.md), both templates, and `sales-calls/transcripts/`.
 
@@ -16,7 +16,7 @@
    - If the source is `folder`, use what's already there.
 2. **Find the transcripts that need a summary:** every file in `sales-calls/transcripts/` with no summary of the same name in `sales-calls/summaries/`. Skip the template and example files.
 3. **Write one summary per transcript,** in the exact format of [summary-template.md](../sales-calls/summaries/summary-template.md), following the rules in [sales-calls/README.md](../sales-calls/README.md).
-4. **Commit and push:** `parse-sales-calls <YYYY-MM-DD>: <N> new summaries`.
+4. **Save:** in GitHub, commit and push `parse-sales-calls <YYYY-MM-DD>: <N> new summaries`.
 
 ## Done when
 

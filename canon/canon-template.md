@@ -1,10 +1,6 @@
 # Canon - [Company name]
 
-**Last updated:** [YYYY-MM-DD]
-
-**Approved:** [N] · **Draft:** [N]
-
-Built per [README.md](README.md). Every component opens with Status, Source, and Last reviewed, one per line. Only a person changes a status to `approved`, one component at a time.
+Agents draft this page from the company's key website pages. Each component's Source line links to the pages its wording came from. A person reviews every component and marks it approved.
 
 ## Who we are
 
@@ -101,18 +97,6 @@ Built per [README.md](README.md). Every component opens with Status, Source, and
 | Role | Title | What they care about | Usual objection |
 |------|-------|----------------------|-----------------|
 | [Economic buyer, champion, user, or other] | [Title] | [One line] | [One line] |
-
-## Proof
-
-### customer-proof
-
-**Status:** draft\
-**Source:** [Customer proof](../content-index/customer-proof/) in the content index\
-**Last reviewed:** Not yet
-
-| Customer | Active | Public name | Public logo | Public case study | Public video | Notes |
-|----------|--------|-------------|-------------|-------------------|--------------|-------|
-| [Customer] | [yes, no, or unknown] | [yes or no] | [yes or no] | [URL, or blank] | [URL, or blank] | [Approval on record, required naming, placement rules, what the website shows today] |
 
 ## Pricing
 

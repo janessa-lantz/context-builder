@@ -25,7 +25,8 @@
 
 - **New:** [N] key pages · [N] customer proof · [N] blog · [N] product releases · [N] other
 - **Key-page changes:** [Page]: "[old wording]" → "[new wording]", or "None."
-- **Customer proof waiting on authorization:** [Rows, or "None."]
+- **Key pages added or removed:** [Pages, or "None."]
+- **New customer proof with no approval on record:** [Customers, or "None."]
 
 ## Issues
 

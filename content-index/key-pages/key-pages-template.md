@@ -1,79 +1,28 @@
 # Key pages - [Company name]
 
-**Domain:** [company.com]
-
-**Last updated:** [YYYY-MM-DD]
-
-**Count:** [N] key pages
-
-Parse per [README.md](README.md).
+The pages that state [Company name]'s core messaging. The rule for what counts is in [update-content-index](../../jobs/update-content-index.md#what-counts-as-a-key-page).
 
 ## Homepage
 
-**URL:** [URL] · **Checked:** [YYYY-MM-DD]
+- [Homepage](url)
 
-- **Headline:** "[H1]" / "[Subhead]"
-- **Primary CTA:** "[Button text]" → [destination]
-- **Category:** "[What they call the space]"
-- **Sections, in order:**
-  1. "[Section heading]": [what it covers]
-  2. "[Section heading]": [what it covers]
-- **Proof shown:** [Logos, metrics, awards, testimonials]
-- **Nav:** [Products and solutions as listed]
-- **Changes:** [YYYY-MM-DD: what changed, old and new wording, or "None since first build."]
+## Product pages
 
-## Product: [Product name]
-
-**URL:** [URL] · **Checked:** [YYYY-MM-DD]
-
-- **Headline:** "[H1]" / "[Subhead]"
-- **What it does:** "[The page's own description]"
-- **Capabilities:** [Feature headings as listed]
-- **Integrations:** [Named integrations]
-- **Proof shown:** [Customers, quotes, metrics on this page]
-- **CTA:** "[Button text]"
-- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
-
-*(Repeat for each product page.)*
-
-## Solution: [Solution name]
-
-**URL:** [URL] · **Checked:** [YYYY-MM-DD]
-
-- **Solution type:** [audience, use-case, or industry]
-- **Audience:** "[Who it's for]"
-- **Headline:** "[H1]" / "[Subhead]"
-- **Pains named:** "[Verbatim]"
-- **Products featured:** [Products the page points to]
-- **How it differs from the homepage (summary):** [One line]
-- **Proof shown:** [Customers, quotes, metrics on this page]
-- **CTA:** "[Button text]"
-- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
-
-*(Repeat for each solution page.)*
+- [Product name](url)
 
 ## Pricing
 
-**URL:** [URL] · **Checked:** [YYYY-MM-DD]
-
-- **Model:** [How it's priced, and the unit]
-- **Tiers:**
-  - **[Tier name]:** [Price exactly as shown] · for "[who it's for]" · CTA "[Button text]"
-  - **[Tier name]:** [Price exactly as shown] · for "[who it's for]" · CTA "[Button text]"
-- **What changes between tiers:** [Features or limits that move a buyer up a tier]
-- **Free tier or trial:** [What's offered, limits, card required or not]
-- **Add-ons and services:** [Anything sold on top]
-- **Enterprise:** [What the top tier promises]
-- **FAQ:**
-  - "[Question]": [One-line summary of the answer]
-- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
+- [Pricing](url)
 
 ## Demo request or sign-up
 
-**URL:** [URL] · **Checked:** [YYYY-MM-DD]
+- [Demo request or sign-up page name](url)
 
-- **Type:** [demo-request or sign-up]
-- **Headline and promise:** "[Verbatim]"
-- **Form fields:** [Fields, in order]
-- **What happens next:** [What the page says about the follow-up]
-- **Changes:** [YYYY-MM-DD: what changed, or "None since first build."]
+## Solution pages
+
+- **By team:** [Solution page name](url)
+- **By industry:** [Solution page name](url)
+
+## Announcements the canon cites
+
+- [Post or press release title](url), [publish date]

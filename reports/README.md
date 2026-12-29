@@ -28,5 +28,5 @@ The [weekly-run](../jobs/weekly-run.md) job writes each report in the format of 
 ## Rules
 
 - **Lead with what changed,** not with what was checked. A quiet week says so in one line.
-- **Link everything** to the file in the repo where the detail lives.
+- **Link everything** to the file or page where the detail lives.
 - **Never leave out a failure.** If a job failed, the run log says what failed and why.

@@ -1,10 +1,8 @@
 # Canon - Acme
 
-> **Fictional example.** Acme is a made-up company, and this canon is built from the other fictional examples in this repo: the Acme [key pages](../content-index/key-pages/key-pages-example.md), [blog](../content-index/blog/blog-example.md), [other content](../content-index/other/other-example.md), and [customer proof](../content-index/customer-proof/customer-proof-example.md), plus the [Globex sales call](../sales-calls/summaries/summary-example.md). Every URL is invented. It's in the format of [canon-template.md](canon-template.md). It's reference only, and the jobs never read it as data.
+> **Fictional example.** Acme is a made-up company, and this canon is built from the other fictional examples in this repo: the Acme [key pages](../content-index/key-pages/key-pages-example.md), [blog](../content-index/blog/blog-example.md), [other content](../content-index/other/other-example.md), and [customer proof](../content-index/customer-proof/customer-proof-example.md). Every URL is invented. It's in the format of [canon-template.md](canon-template.md). It's reference only, and the jobs never read it as data.
 
-**Last updated:** 2026-11-23
-
-**Approved:** 9 · **Draft:** 2
+Agents draft this page from the company's key website pages. Each component's Source line links to the pages its wording came from. A person reviews every component and marks it approved.
 
 ## Who we are
 
@@ -103,31 +101,10 @@ AP automation
 ### buying-committee
 
 **Status:** draft\
-**Source:** [Multi-entity finance teams](https://acme.example.com/solutions/multi-entity), pains named; [Globex call summary](../sales-calls/summaries/summary-example.md), MEDDPICC, 2026-11-12\
+**Source:** None yet\
 **Last reviewed:** Not yet
 
-| Role | Title | What they care about | Usual objection |
-|------|-------|----------------------|-----------------|
-| Champion | Controller | Getting close down to a target date | Doubts any vendor's implementation-speed claim |
-| Economic buyer | CFO | Cost against hiring more AP clerks | Signs off on anything over $50K a year |
-| Blocker | IT | Whether it could be built on the ERP instead | We could build this on top of the ERP |
-
-## Proof
-
-### customer-proof
-
-**Status:** 🟢 approved\
-**Source:** [Customer proof](../content-index/customer-proof/customer-proof-example.md) in the content index\
-**Last reviewed:** 2026-11-20
-
-| Customer | Active | Public name | Public logo | Public case study | Public video | Notes |
-|----------|--------|-------------|-------------|-------------------|--------------|-------|
-| Hooli Supply | unknown | no | no | | | Name and Controller quote approved for sales materials only (VP Finance, by email, 2026-04-14). Never on the website. Not on the website today. |
-| Initrode | | yes | yes | | | Logo only. No approval on record. The website shows the logo on the homepage and the customers page. |
-| Pied Piper Distribution | unknown | no | no | | | Reference calls with late-stage prospects only, at most two a quarter. Name in proposals only. Not on the website today. |
-| Soylent Foods | yes | yes | yes | https://acme.example.com/customers/soylent | | Signed case study release from the Controller, 2026-10-15. Usable anywhere, including paid ads. The website shows the logo and the case study. |
-| Vandelay Industries | yes | yes | yes | https://acme.example.com/customers/vandelay | | Case study release from Vandelay's marketing team, 2026-06-03. Usable anywhere except paid ads until 2027-06-30. Elaine Marsh's quote may run with her name and title. The website shows the logo, the case study, and a result on the Match page. |
-| Wayne Logistics | unknown | no | no | | | Logo and the 11-entity result are for sales decks and proposals only, under the publicity clause of the MSA (section 12.3). The video has no approval on record, so confirm before any use. The website shows the logo in the homepage logo bar, the result on the multi-entity solution page, and the video on the customers page. |
+Nothing published to draft this from yet.
 
 ## Pricing
 
